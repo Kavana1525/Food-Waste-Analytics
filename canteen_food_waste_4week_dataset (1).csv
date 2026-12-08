@@ -1,0 +1,876 @@
+Date,Week,Day,Day_Type,Meal_Type,Food_Item,Category,Veg_NonVeg,Planned_Students,Actual_Students,Unit,Prepared_Qty,Consumed_Qty,Waste_Qty,Waste_Percent,Primary_Waste_Reason,Waste_Cost_Rs
+2026-11-02,1,Monday,Weekday,Breakfast,Masala Dosa,Tiffin,Veg,488,503,kg,36.21,35.74,0.46,1.3,Minimal / sold out,27.76
+2026-11-02,1,Monday,Weekday,Breakfast,Chapati Kurma,Tiffin,Veg,488,503,kg,34.06,27.22,6.84,20.1,Plate leftover,410.26
+2026-11-02,1,Monday,Weekday,Breakfast,Pongal,Tiffin,Veg,488,503,kg,40.78,34.89,5.89,14.4,Plate leftover,353.21
+2026-11-02,1,Monday,Weekday,Breakfast,Sambar,Gravy,Veg,488,503,kg,66.97,51.46,15.52,23.2,Overproduction,853.42
+2026-11-02,1,Monday,Weekday,Breakfast,Coconut Chutney,Side,Veg,488,503,kg,14.78,12.9,1.88,12.7,Plate leftover,188.1
+2026-11-02,1,Monday,Weekday,Breakfast,Tea,Beverage,Veg,488,503,L,70.14,59.18,10.96,15.6,Overproduction,383.76
+2026-11-02,1,Monday,Weekday,Breakfast,Coffee,Beverage,Veg,488,503,L,38.23,36.46,1.77,4.6,Plate leftover,61.92
+2026-11-02,1,Monday,Weekday,Breakfast,Bread Jam,Bread,Veg,488,503,kg,8.17,6.26,1.91,23.3,Low demand / disliked,133.42
+2026-11-02,1,Monday,Weekday,Lunch,Rice,Staple,Veg,687,697,kg,181.63,149.67,31.96,17.6,Overproduction,1437.99
+2026-11-02,1,Monday,Weekday,Lunch,Chapati,Bread,Veg,687,697,kg,64.57,48.09,16.48,25.5,Overproduction,1153.66
+2026-11-02,1,Monday,Weekday,Lunch,Mixed Dal,Gravy,Veg,687,697,kg,68.39,50.98,17.42,25.5,Overproduction,958.0
+2026-11-02,1,Monday,Weekday,Lunch,Rasam,Gravy,Veg,687,697,kg,47.36,37.55,9.81,20.7,Plate leftover,539.62
+2026-11-02,1,Monday,Weekday,Lunch,Mixed Veg Curry,Curry,Veg,687,697,kg,47.55,43.82,3.74,7.9,Plate leftover,336.39
+2026-11-02,1,Monday,Weekday,Lunch,Bhindi Fry,Dry Veg,Veg,687,697,kg,29.09,26.69,2.4,8.3,Plate leftover,204.09
+2026-11-02,1,Monday,Weekday,Lunch,Veg Pulao,Rice Dish,Veg,687,697,kg,77.41,63.37,14.04,18.1,Plate leftover,1053.23
+2026-11-02,1,Monday,Weekday,Lunch,Curd,Dairy,Veg,687,697,kg,43.56,35.48,8.08,18.5,Plate leftover,484.62
+2026-11-02,1,Monday,Weekday,Lunch,Papad,Side,Veg,687,697,kg,7.53,5.95,1.58,21.0,Overproduction,157.75
+2026-11-02,1,Monday,Weekday,Lunch,Salad,Side,Veg,687,697,kg,13.95,8.97,4.99,35.7,Low demand / disliked,498.6
+2026-11-02,1,Monday,Weekday,Lunch,Buttermilk,Beverage,Veg,687,697,L,69.63,63.0,6.63,9.5,Spoilage / leftover,231.99
+2026-11-02,1,Monday,Weekday,Snack,French Fries,Snack,Veg,394,354,kg,16.43,13.34,3.09,18.8,Low attendance,401.18
+2026-11-02,1,Monday,Weekday,Snack,Pakoda,Snack,Veg,394,354,kg,10.72,8.18,2.54,23.7,Low attendance,330.81
+2026-11-02,1,Monday,Weekday,Snack,Tea,Beverage,Veg,394,354,L,51.38,39.67,11.71,22.8,Low attendance,409.93
+2026-11-02,1,Monday,Weekday,Snack,Coffee,Beverage,Veg,394,354,L,35.13,26.52,8.6,24.5,Low attendance,301.16
+2026-11-02,1,Monday,Weekday,Dinner,Chapati,Bread,Veg,672,697,kg,57.5,53.58,3.92,6.8,Plate leftover,274.14
+2026-11-02,1,Monday,Weekday,Dinner,Rice,Staple,Veg,672,697,kg,176.01,155.48,20.52,11.7,Plate leftover,923.6
+2026-11-02,1,Monday,Weekday,Dinner,Sambar,Gravy,Veg,672,697,kg,84.79,83.11,1.68,2.0,Plate leftover,92.44
+2026-11-02,1,Monday,Weekday,Dinner,Rajma Masala,Curry,Veg,672,697,kg,43.24,33.96,9.29,21.5,Overproduction,835.82
+2026-11-02,1,Monday,Weekday,Dinner,Capsicum Fry,Dry Veg,Veg,672,697,kg,29.24,22.78,6.46,22.1,Plate leftover,549.31
+2026-11-02,1,Monday,Weekday,Dinner,Lemon Rice,Rice Dish,Veg,672,697,kg,74.86,59.15,15.72,21.0,Plate leftover,1178.79
+2026-11-02,1,Monday,Weekday,Dinner,Curd,Dairy,Veg,672,697,kg,38.44,37.62,0.82,2.1,Spoilage / leftover,48.98
+2026-11-02,1,Monday,Weekday,Dinner,Milk,Dairy,Veg,672,697,L,47.69,33.71,13.98,29.3,Overproduction,839.07
+2026-11-03,1,Tuesday,Weekday,Breakfast,Uttapam,Tiffin,Veg,495,450,kg,25.56,18.42,7.14,27.9,Plate leftover,428.37
+2026-11-03,1,Tuesday,Weekday,Breakfast,Aloo Paratha,Tiffin,Veg,495,450,kg,24.84,18.02,6.82,27.4,Plate leftover,409.01
+2026-11-03,1,Tuesday,Weekday,Breakfast,Kesari Bath,Sweet,Veg,495,450,kg,17.54,12.86,4.67,26.6,Overproduction,747.46
+2026-11-03,1,Tuesday,Weekday,Breakfast,Omelette,Protein,Non-Veg,495,450,kg,14.84,11.33,3.51,23.6,Plate leftover,841.47
+2026-11-03,1,Tuesday,Weekday,Breakfast,Sambar,Gravy,Veg,495,450,kg,61.68,51.4,10.29,16.7,Plate leftover,565.83
+2026-11-03,1,Tuesday,Weekday,Breakfast,Coconut Chutney,Side,Veg,495,450,kg,14.34,12.5,1.83,12.8,Plate leftover,183.36
+2026-11-03,1,Tuesday,Weekday,Breakfast,Tea,Beverage,Veg,495,450,L,71.88,45.57,26.32,36.6,Overproduction,921.04
+2026-11-03,1,Tuesday,Weekday,Breakfast,Coffee,Beverage,Veg,495,450,L,43.17,32.21,10.96,25.4,Plate leftover,383.56
+2026-11-03,1,Tuesday,Weekday,Breakfast,Bread Jam,Bread,Veg,495,450,kg,8.39,5.7,2.69,32.1,Low demand / disliked,188.38
+2026-11-03,1,Tuesday,Weekday,Lunch,Rice,Staple,Veg,707,651,kg,183.29,133.28,50.01,27.3,Plate leftover,2250.44
+2026-11-03,1,Tuesday,Weekday,Lunch,Chapati,Bread,Veg,707,651,kg,64.41,46.34,18.06,28.0,Plate leftover,1264.5
+2026-11-03,1,Tuesday,Weekday,Lunch,Dal Fry,Gravy,Veg,707,651,kg,79.72,56.05,23.67,29.7,Plate leftover,1302.08
+2026-11-03,1,Tuesday,Weekday,Lunch,Potato Curry,Curry,Veg,707,651,kg,61.47,40.9,20.57,33.5,Overproduction,1851.59
+2026-11-03,1,Tuesday,Weekday,Lunch,Gobi Fry,Dry Veg,Veg,707,651,kg,32.67,27.07,5.6,17.2,Plate leftover,476.34
+2026-11-03,1,Tuesday,Weekday,Lunch,Curd,Dairy,Veg,707,651,kg,40.58,33.79,6.79,16.7,Plate leftover,407.35
+2026-11-03,1,Tuesday,Weekday,Lunch,Papad,Side,Veg,707,651,kg,7.64,5.14,2.5,32.8,Overproduction,250.41
+2026-11-03,1,Tuesday,Weekday,Lunch,Salad,Side,Veg,707,651,kg,13.28,8.15,5.13,38.6,Plate leftover,512.77
+2026-11-03,1,Tuesday,Weekday,Lunch,Buttermilk,Beverage,Veg,707,651,L,70.56,50.11,20.45,29.0,Plate leftover,715.89
+2026-11-03,1,Tuesday,Weekday,Snack,Sprouts Chaat,Snack,Veg,411,423,kg,8.97,6.3,2.68,29.9,Low demand / disliked,348.29
+2026-11-03,1,Tuesday,Weekday,Snack,Veg Cutlet,Snack,Veg,411,423,kg,9.33,7.04,2.29,24.5,Low demand / disliked,297.15
+2026-11-03,1,Tuesday,Weekday,Snack,Tea,Beverage,Veg,411,423,L,53.2,41.43,11.76,22.1,Plate leftover,411.7
+2026-11-03,1,Tuesday,Weekday,Snack,Coffee,Beverage,Veg,411,423,L,34.58,28.76,5.82,16.8,Plate leftover,203.66
+2026-11-03,1,Tuesday,Weekday,Dinner,Chapati,Bread,Veg,669,699,kg,55.98,47.27,8.71,15.6,Plate leftover,609.6
+2026-11-03,1,Tuesday,Weekday,Dinner,Rice,Staple,Veg,669,699,kg,166.08,156.08,9.99,6.0,Plate leftover,449.59
+2026-11-03,1,Tuesday,Weekday,Dinner,Moong Dal,Gravy,Veg,669,699,kg,59.55,48.97,10.58,17.8,Plate leftover,581.96
+2026-11-03,1,Tuesday,Weekday,Dinner,Chana Masala,Curry,Veg,669,699,kg,47.03,41.99,5.03,10.7,Overproduction,452.96
+2026-11-03,1,Tuesday,Weekday,Dinner,Carrot Beans Palya,Dry Veg,Veg,669,699,kg,31.06,22.23,8.82,28.4,Low demand / disliked,750.07
+2026-11-03,1,Tuesday,Weekday,Dinner,Veg Pulao,Rice Dish,Veg,669,699,kg,74.83,58.22,16.61,22.2,Plate leftover,1245.42
+2026-11-03,1,Tuesday,Weekday,Dinner,Egg Curry,Curry,Non-Veg,669,699,kg,39.89,37.91,1.98,5.0,Spoilage / leftover,285.18
+2026-11-03,1,Tuesday,Weekday,Dinner,Curd,Dairy,Veg,669,699,kg,40.34,35.46,4.89,12.1,Plate leftover,293.2
+2026-11-03,1,Tuesday,Weekday,Dinner,Banana,Fruit,Veg,669,699,kg,21.46,17.09,4.37,20.4,Plate leftover,262.23
+2026-11-04,1,Wednesday,Weekday,Breakfast,Vada,Tiffin,Veg,494,504,kg,20.78,15.27,5.51,26.5,Plate leftover,330.58
+2026-11-04,1,Wednesday,Weekday,Breakfast,Poori,Tiffin,Veg,494,504,kg,27.25,22.95,4.3,15.8,Plate leftover,258.22
+2026-11-04,1,Wednesday,Weekday,Breakfast,Idli,Tiffin,Veg,494,504,kg,47.34,35.56,11.78,24.9,Plate leftover,706.94
+2026-11-04,1,Wednesday,Weekday,Breakfast,Sambar,Gravy,Veg,494,504,kg,62.81,57.14,5.67,9.0,Plate leftover,311.86
+2026-11-04,1,Wednesday,Weekday,Breakfast,Coconut Chutney,Side,Veg,494,504,kg,14.84,13.36,1.48,10.0,Plate leftover,147.97
+2026-11-04,1,Wednesday,Weekday,Breakfast,Potato Bhaji,Side,Veg,494,504,kg,23.67,17.8,5.87,24.8,Overproduction,587.25
+2026-11-04,1,Wednesday,Weekday,Breakfast,Tea,Beverage,Veg,494,504,L,69.41,61.53,7.88,11.3,Overproduction,275.71
+2026-11-04,1,Wednesday,Weekday,Breakfast,Coffee,Beverage,Veg,494,504,L,40.51,34.99,5.52,13.6,Plate leftover,193.16
+2026-11-04,1,Wednesday,Weekday,Breakfast,Bread Jam,Bread,Veg,494,504,kg,7.73,6.81,0.93,12.0,Low demand / disliked,64.84
+2026-11-04,1,Wednesday,Weekday,Lunch,Rice,Staple,Veg,724,644,kg,173.01,123.01,50.0,28.9,Low attendance,2250.15
+2026-11-04,1,Wednesday,Weekday,Lunch,Chapati,Bread,Veg,724,644,kg,64.8,50.81,13.99,21.6,Low attendance,979.51
+2026-11-04,1,Wednesday,Weekday,Lunch,Sambar,Gravy,Veg,724,644,kg,90.94,62.25,28.69,31.5,Low attendance,1577.94
+2026-11-04,1,Wednesday,Weekday,Lunch,Rasam,Gravy,Veg,724,644,kg,52.94,40.4,12.54,23.7,Low attendance,689.7
+2026-11-04,1,Wednesday,Weekday,Lunch,Chana Masala,Curry,Veg,724,644,kg,51.24,34.29,16.95,33.1,Low attendance,1525.15
+2026-11-04,1,Wednesday,Weekday,Lunch,Beans Poriyal,Dry Veg,Veg,724,644,kg,33.86,21.97,11.89,35.1,Low attendance,1010.51
+2026-11-04,1,Wednesday,Weekday,Lunch,Veg Biryani,Rice Dish,Veg,724,644,kg,130.33,107.86,22.47,17.2,Low attendance,1685.0
+2026-11-04,1,Wednesday,Weekday,Lunch,Chicken Curry,Curry,Non-Veg,724,644,kg,56.63,52.11,4.53,8.0,Low attendance,652.12
+2026-11-04,1,Wednesday,Weekday,Lunch,Curd,Dairy,Veg,724,644,kg,48.28,30.99,17.29,35.8,Low attendance,1037.55
+2026-11-04,1,Wednesday,Weekday,Lunch,Papad,Side,Veg,724,644,kg,6.88,4.9,1.98,28.8,Low attendance,198.38
+2026-11-04,1,Wednesday,Weekday,Lunch,Salad,Side,Veg,724,644,kg,15.15,9.21,5.95,39.2,Low attendance,594.55
+2026-11-04,1,Wednesday,Weekday,Lunch,Buttermilk,Beverage,Veg,724,644,L,71.76,55.44,16.32,22.7,Low attendance,571.23
+2026-11-04,1,Wednesday,Weekday,Snack,Bonda,Snack,Veg,389,425,kg,10.09,7.79,2.3,22.8,Plate leftover,298.58
+2026-11-04,1,Wednesday,Weekday,Snack,Veg Puff,Snack,Veg,389,425,kg,10.08,9.32,0.76,7.6,Plate leftover,99.32
+2026-11-04,1,Wednesday,Weekday,Snack,Tea,Beverage,Veg,389,425,L,54.81,52.13,2.68,4.9,Overproduction,93.68
+2026-11-04,1,Wednesday,Weekday,Snack,Coffee,Beverage,Veg,389,425,L,32.23,31.74,0.49,1.5,Plate leftover,17.19
+2026-11-04,1,Wednesday,Weekday,Dinner,Chapati,Bread,Veg,647,701,kg,55.89,50.59,5.3,9.5,Plate leftover,370.91
+2026-11-04,1,Wednesday,Weekday,Dinner,Rice,Staple,Veg,647,701,kg,172.66,161.6,11.06,6.4,Overproduction,497.56
+2026-11-04,1,Wednesday,Weekday,Dinner,Dal Tadka,Gravy,Veg,647,701,kg,69.15,59.12,10.04,14.5,Plate leftover,551.94
+2026-11-04,1,Wednesday,Weekday,Dinner,Soya Chunks Curry,Curry,Veg,647,701,kg,28.08,19.1,8.98,32.0,Plate leftover,808.52
+2026-11-04,1,Wednesday,Weekday,Dinner,Gobi Fry,Dry Veg,Veg,647,701,kg,29.35,27.37,1.99,6.8,Plate leftover,168.81
+2026-11-04,1,Wednesday,Weekday,Dinner,Tomato Rice,Rice Dish,Veg,647,701,kg,69.3,59.97,9.32,13.5,Plate leftover,699.23
+2026-11-04,1,Wednesday,Weekday,Dinner,Curd,Dairy,Veg,647,701,kg,38.71,36.56,2.14,5.5,Plate leftover,128.6
+2026-11-05,1,Thursday,Weekday,Breakfast,Khara Bath,Tiffin,Veg,491,465,kg,30.86,24.45,6.41,20.8,Low demand / disliked,384.58
+2026-11-05,1,Thursday,Weekday,Breakfast,Set Dosa,Tiffin,Veg,491,465,kg,24.14,19.54,4.6,19.1,Plate leftover,276.13
+2026-11-05,1,Thursday,Weekday,Breakfast,Upma,Tiffin,Veg,491,465,kg,47.73,28.21,19.51,40.9,Low demand / disliked,1170.85
+2026-11-05,1,Thursday,Weekday,Breakfast,Boiled Eggs,Protein,Non-Veg,491,465,kg,16.93,12.93,4.0,23.6,Plate leftover,959.28
+2026-11-05,1,Thursday,Weekday,Breakfast,Sambar,Gravy,Veg,491,465,kg,65.52,54.84,10.68,16.3,Overproduction,587.65
+2026-11-05,1,Thursday,Weekday,Breakfast,Coconut Chutney,Side,Veg,491,465,kg,16.47,11.18,5.29,32.1,Overproduction,528.81
+2026-11-05,1,Thursday,Weekday,Breakfast,Tea,Beverage,Veg,491,465,L,63.18,51.34,11.84,18.7,Plate leftover,414.35
+2026-11-05,1,Thursday,Weekday,Breakfast,Coffee,Beverage,Veg,491,465,L,44.18,33.66,10.52,23.8,Overproduction,368.27
+2026-11-05,1,Thursday,Weekday,Breakfast,Bread Jam,Bread,Veg,491,465,kg,8.51,5.23,3.28,38.6,Low demand / disliked,229.82
+2026-11-05,1,Thursday,Weekday,Lunch,Rice,Staple,Veg,692,643,kg,179.02,129.53,49.5,27.6,Plate leftover,2227.34
+2026-11-05,1,Thursday,Weekday,Lunch,Chapati,Bread,Veg,692,643,kg,60.84,51.36,9.48,15.6,Plate leftover,663.75
+2026-11-05,1,Thursday,Weekday,Lunch,Moong Dal,Gravy,Veg,692,643,kg,63.29,46.24,17.05,26.9,Low demand / disliked,937.59
+2026-11-05,1,Thursday,Weekday,Lunch,Veg Kurma,Curry,Veg,692,643,kg,49.98,33.36,16.62,33.3,Overproduction,1495.62
+2026-11-05,1,Thursday,Weekday,Lunch,Aloo Fry,Dry Veg,Veg,692,643,kg,32.92,28.63,4.29,13.0,Overproduction,364.62
+2026-11-05,1,Thursday,Weekday,Lunch,Payasam,Sweet,Veg,692,643,kg,39.63,28.09,11.54,29.1,Plate leftover,1846.49
+2026-11-05,1,Thursday,Weekday,Lunch,Curd,Dairy,Veg,692,643,kg,40.18,32.61,7.58,18.9,Plate leftover,454.61
+2026-11-05,1,Thursday,Weekday,Lunch,Papad,Side,Veg,692,643,kg,6.73,5.23,1.51,22.4,Plate leftover,150.55
+2026-11-05,1,Thursday,Weekday,Lunch,Salad,Side,Veg,692,643,kg,13.32,9.27,4.04,30.4,Plate leftover,404.28
+2026-11-05,1,Thursday,Weekday,Lunch,Buttermilk,Beverage,Veg,692,643,L,69.29,51.72,17.57,25.4,Spoilage / leftover,614.82
+2026-11-05,1,Thursday,Weekday,Snack,Pakoda,Snack,Veg,404,382,kg,11.46,8.61,2.85,24.9,Overproduction,370.28
+2026-11-05,1,Thursday,Weekday,Snack,Vada Pav,Snack,Veg,404,382,kg,14.78,11.16,3.62,24.5,Plate leftover,470.6
+2026-11-05,1,Thursday,Weekday,Snack,Tea,Beverage,Veg,404,382,L,56.15,38.97,17.19,30.6,Plate leftover,601.48
+2026-11-05,1,Thursday,Weekday,Snack,Coffee,Beverage,Veg,404,382,L,36.07,26.47,9.59,26.6,Overproduction,335.82
+2026-11-05,1,Thursday,Weekday,Dinner,Chapati,Bread,Veg,653,598,kg,58.72,42.72,16.0,27.3,Plate leftover,1120.18
+2026-11-05,1,Thursday,Weekday,Dinner,Rice,Staple,Veg,653,598,kg,167.65,114.48,53.16,31.7,Plate leftover,2392.35
+2026-11-05,1,Thursday,Weekday,Dinner,Mixed Dal,Gravy,Veg,653,598,kg,60.47,41.47,19.0,31.4,Plate leftover,1044.78
+2026-11-05,1,Thursday,Weekday,Dinner,Aloo Matar,Curry,Veg,653,598,kg,37.78,28.34,9.44,25.0,Plate leftover,849.61
+2026-11-05,1,Thursday,Weekday,Dinner,Capsicum Fry,Dry Veg,Veg,653,598,kg,30.36,22.54,7.82,25.7,Plate leftover,664.33
+2026-11-05,1,Thursday,Weekday,Dinner,Khichdi,Rice Dish,Veg,653,598,kg,59.33,34.85,24.49,41.3,Low demand / disliked,1836.43
+2026-11-05,1,Thursday,Weekday,Dinner,Curd,Dairy,Veg,653,598,kg,39.63,30.64,8.99,22.7,Plate leftover,539.43
+2026-11-05,1,Thursday,Weekday,Dinner,Milk,Dairy,Veg,653,598,L,40.82,30.03,10.79,26.4,Low demand / disliked,647.49
+2026-11-06,1,Friday,Weekday,Breakfast,Sprouts,Protein,Veg,509,472,kg,7.21,4.78,2.43,33.7,Low demand / disliked,364.69
+2026-11-06,1,Friday,Weekday,Breakfast,Kesari Bath,Sweet,Veg,509,472,kg,16.9,13.1,3.8,22.5,Plate leftover,607.99
+2026-11-06,1,Friday,Weekday,Breakfast,Bisibele Bath,Rice Dish,Veg,509,472,kg,52.48,41.39,11.1,21.1,Overproduction,832.13
+2026-11-06,1,Friday,Weekday,Breakfast,Tea,Beverage,Veg,509,472,L,74.21,56.56,17.65,23.8,Overproduction,617.91
+2026-11-06,1,Friday,Weekday,Breakfast,Coffee,Beverage,Veg,509,472,L,44.33,33.47,10.86,24.5,Plate leftover,380.06
+2026-11-06,1,Friday,Weekday,Breakfast,Bread Jam,Bread,Veg,509,472,kg,8.51,6.03,2.48,29.2,Low demand / disliked,173.9
+2026-11-06,1,Friday,Weekday,Lunch,Rice,Staple,Veg,684,764,kg,161.29,157.82,3.47,2.2,Minimal / sold out,156.26
+2026-11-06,1,Friday,Weekday,Lunch,Chapati,Bread,Veg,684,764,kg,64.55,56.1,8.44,13.1,Overproduction,591.13
+2026-11-06,1,Friday,Weekday,Lunch,Dal Tadka,Gravy,Veg,684,764,kg,73.48,67.02,6.46,8.8,Plate leftover,355.22
+2026-11-06,1,Friday,Weekday,Lunch,Rasam,Gravy,Veg,684,764,kg,50.92,42.46,8.46,16.6,Plate leftover,465.32
+2026-11-06,1,Friday,Weekday,Lunch,Aloo Matar,Curry,Veg,684,764,kg,39.13,32.7,6.44,16.4,Plate leftover,579.28
+2026-11-06,1,Friday,Weekday,Lunch,Bhindi Fry,Dry Veg,Veg,684,764,kg,30.26,29.67,0.59,1.9,Minimal / sold out,50.12
+2026-11-06,1,Friday,Weekday,Lunch,Pulav,Rice Dish,Veg,684,764,kg,87.12,83.04,4.08,4.7,Plate leftover,306.16
+2026-11-06,1,Friday,Weekday,Lunch,Fish Fry,Protein,Non-Veg,684,764,kg,31.32,30.88,0.44,1.4,Minimal / sold out,106.07
+2026-11-06,1,Friday,Weekday,Lunch,Curd,Dairy,Veg,684,764,kg,43.5,39.49,4.0,9.2,Plate leftover,240.24
+2026-11-06,1,Friday,Weekday,Lunch,Papad,Side,Veg,684,764,kg,7.49,6.76,0.73,9.8,Overproduction,73.07
+2026-11-06,1,Friday,Weekday,Lunch,Salad,Side,Veg,684,764,kg,14.55,10.2,4.35,29.9,Low demand / disliked,435.02
+2026-11-06,1,Friday,Weekday,Lunch,Buttermilk,Beverage,Veg,684,764,L,68.01,59.08,8.93,13.1,Plate leftover,312.68
+2026-11-06,1,Friday,Weekday,Snack,Samosa,Snack,Veg,406,436,kg,17.24,16.23,1.01,5.9,Overproduction,131.15
+2026-11-06,1,Friday,Weekday,Snack,Mirchi Bajji,Snack,Veg,406,436,kg,9.37,8.72,0.64,6.9,Plate leftover,83.72
+2026-11-06,1,Friday,Weekday,Snack,Tea,Beverage,Veg,406,436,L,50.92,46.14,4.79,9.4,Plate leftover,167.52
+2026-11-06,1,Friday,Weekday,Snack,Coffee,Beverage,Veg,406,436,L,36.36,27.67,8.68,23.9,Overproduction,303.94
+2026-11-06,1,Friday,Weekday,Dinner,Chapati,Bread,Veg,670,689,kg,61.09,47.18,13.91,22.8,Plate leftover,973.84
+2026-11-06,1,Friday,Weekday,Dinner,Rice,Staple,Veg,670,689,kg,180.03,142.61,37.42,20.8,Overproduction,1683.73
+2026-11-06,1,Friday,Weekday,Dinner,Sambar,Gravy,Veg,670,689,kg,85.62,74.16,11.46,13.4,Plate leftover,630.03
+2026-11-06,1,Friday,Weekday,Dinner,Paneer Butter Masala,Curry,Veg,670,689,kg,34.65,33.88,0.77,2.2,Plate leftover,69.11
+2026-11-06,1,Friday,Weekday,Dinner,Aloo Fry,Dry Veg,Veg,670,689,kg,28.57,28.1,0.47,1.6,Minimal / sold out,39.84
+2026-11-06,1,Friday,Weekday,Dinner,Lemon Rice,Rice Dish,Veg,670,689,kg,79.35,64.77,14.58,18.4,Overproduction,1093.67
+2026-11-06,1,Friday,Weekday,Dinner,Curd,Dairy,Veg,670,689,kg,40.31,36.78,3.53,8.8,Plate leftover,211.75
+2026-11-06,1,Friday,Weekday,Dinner,Banana,Fruit,Veg,670,689,kg,23.41,16.57,6.84,29.2,Plate leftover,410.49
+2026-11-07,1,Saturday,Weekend,Breakfast,Idli,Tiffin,Veg,466,408,kg,46.21,29.24,16.97,36.7,Low attendance,1018.2
+2026-11-07,1,Saturday,Weekend,Breakfast,Dosa,Tiffin,Veg,466,408,kg,28.3,19.49,8.82,31.2,Low attendance,529.02
+2026-11-07,1,Saturday,Weekend,Breakfast,Boiled Eggs,Protein,Non-Veg,466,408,kg,16.66,12.2,4.47,26.8,Low attendance,1071.93
+2026-11-07,1,Saturday,Weekend,Breakfast,Sambar,Gravy,Veg,466,408,kg,57.62,38.83,18.79,32.6,Low attendance,1033.7
+2026-11-07,1,Saturday,Weekend,Breakfast,Coconut Chutney,Side,Veg,466,408,kg,15.33,9.74,5.59,36.5,Low attendance,559.48
+2026-11-07,1,Saturday,Weekend,Breakfast,Tea,Beverage,Veg,466,408,L,60.16,48.09,12.08,20.1,Low attendance,422.67
+2026-11-07,1,Saturday,Weekend,Breakfast,Coffee,Beverage,Veg,466,408,L,40.51,28.34,12.17,30.0,Low attendance,425.99
+2026-11-07,1,Saturday,Weekend,Breakfast,Bread Jam,Bread,Veg,466,408,kg,7.94,5.63,2.31,29.1,Low attendance,161.65
+2026-11-07,1,Saturday,Weekend,Lunch,Rice,Staple,Veg,653,574,kg,158.33,118.18,40.15,25.4,Low attendance,1806.82
+2026-11-07,1,Saturday,Weekend,Lunch,Chapati,Bread,Veg,653,574,kg,61.54,42.35,19.19,31.2,Low attendance,1343.61
+2026-11-07,1,Saturday,Weekend,Lunch,Dal Fry,Gravy,Veg,653,574,kg,76.28,48.19,28.1,36.8,Low attendance,1545.26
+2026-11-07,1,Saturday,Weekend,Lunch,Rasam,Gravy,Veg,653,574,kg,50.69,33.11,17.58,34.7,Low attendance,966.87
+2026-11-07,1,Saturday,Weekend,Lunch,Kadai Veg,Curry,Veg,653,574,kg,37.62,22.77,14.85,39.5,Low attendance,1336.2
+2026-11-07,1,Saturday,Weekend,Lunch,Beetroot Palya,Dry Veg,Veg,653,574,kg,29.2,19.23,9.98,34.2,Low attendance,848.0
+2026-11-07,1,Saturday,Weekend,Lunch,Curd,Dairy,Veg,653,574,kg,40.12,29.05,11.07,27.6,Low attendance,663.9
+2026-11-07,1,Saturday,Weekend,Lunch,Papad,Side,Veg,653,574,kg,7.06,4.88,2.18,30.8,Low attendance,217.65
+2026-11-07,1,Saturday,Weekend,Lunch,Salad,Side,Veg,653,574,kg,13.4,7.35,6.05,45.2,Low attendance,605.28
+2026-11-07,1,Saturday,Weekend,Lunch,Buttermilk,Beverage,Veg,653,574,L,65.99,45.62,20.37,30.9,Low attendance,713.03
+2026-11-07,1,Saturday,Weekend,Snack,Veg Puff,Snack,Veg,382,307,kg,9.77,6.44,3.33,34.1,Low attendance,433.45
+2026-11-07,1,Saturday,Weekend,Snack,Pani Puri,Snack,Veg,382,307,kg,12.7,9.42,3.28,25.8,Low attendance,426.45
+2026-11-07,1,Saturday,Weekend,Snack,Onion Bajji,Snack,Veg,382,307,kg,10.69,7.11,3.58,33.5,Low attendance,464.89
+2026-11-07,1,Saturday,Weekend,Snack,Egg Puff,Snack,Non-Veg,382,307,kg,8.35,4.72,3.63,43.5,Low attendance,755.44
+2026-11-07,1,Saturday,Weekend,Snack,Tea,Beverage,Veg,382,307,L,52.18,37.42,14.75,28.3,Low attendance,516.42
+2026-11-07,1,Saturday,Weekend,Snack,Coffee,Beverage,Veg,382,307,L,34.68,22.59,12.09,34.9,Low attendance,423.15
+2026-11-07,1,Saturday,Weekend,Dinner,Chapati,Bread,Veg,594,495,kg,52.59,34.76,17.83,33.9,Low attendance,1247.92
+2026-11-07,1,Saturday,Weekend,Dinner,Rice,Staple,Veg,594,495,kg,158.22,114.35,43.87,27.7,Low attendance,1974.32
+2026-11-07,1,Saturday,Weekend,Dinner,Moong Dal,Gravy,Veg,594,495,kg,56.38,33.8,22.57,40.0,Low attendance,1241.53
+2026-11-07,1,Saturday,Weekend,Dinner,Kadai Veg,Curry,Veg,594,495,kg,32.26,19.52,12.74,39.5,Low attendance,1146.59
+2026-11-07,1,Saturday,Weekend,Dinner,Carrot Beans Palya,Dry Veg,Veg,594,495,kg,25.43,17.27,8.16,32.1,Low attendance,693.37
+2026-11-07,1,Saturday,Weekend,Dinner,Veg Fried Rice,Rice Dish,Veg,594,495,kg,78.46,71.68,6.78,8.6,Low attendance,508.41
+2026-11-07,1,Saturday,Weekend,Dinner,Egg Bhurji,Protein,Non-Veg,594,495,kg,26.94,19.92,7.02,26.1,Low attendance,1684.98
+2026-11-07,1,Saturday,Weekend,Dinner,Curd,Dairy,Veg,594,495,kg,35.95,24.47,11.47,31.9,Low attendance,688.46
+2026-11-08,1,Sunday,Weekend,Breakfast,Uttapam,Tiffin,Veg,429,271,kg,20.73,9.97,10.76,51.9,Low attendance,645.72
+2026-11-08,1,Sunday,Weekend,Breakfast,Upma,Tiffin,Veg,429,271,kg,38.05,17.35,20.7,54.4,Low attendance,1241.97
+2026-11-08,1,Sunday,Weekend,Breakfast,Sambar,Gravy,Veg,429,271,kg,52.09,29.94,22.15,42.5,Low attendance,1218.42
+2026-11-08,1,Sunday,Weekend,Breakfast,Coconut Chutney,Side,Veg,429,271,kg,13.94,6.86,7.08,50.8,Low attendance,707.64
+2026-11-08,1,Sunday,Weekend,Breakfast,Tea,Beverage,Veg,429,271,L,56.45,32.95,23.5,41.6,Low attendance,822.45
+2026-11-08,1,Sunday,Weekend,Breakfast,Coffee,Beverage,Veg,429,271,L,36.82,18.95,17.87,48.5,Low attendance,625.45
+2026-11-08,1,Sunday,Weekend,Breakfast,Bread Jam,Bread,Veg,429,271,kg,6.89,3.46,3.42,49.7,Low attendance,239.68
+2026-11-08,1,Sunday,Weekend,Lunch,Rice,Staple,Veg,630,497,kg,161.57,106.08,55.49,34.3,Low attendance,2496.92
+2026-11-08,1,Sunday,Weekend,Lunch,Chapati,Bread,Veg,630,497,kg,58.2,38.3,19.89,34.2,Low attendance,1392.56
+2026-11-08,1,Sunday,Weekend,Lunch,Mixed Dal,Gravy,Veg,630,497,kg,63.19,33.42,29.77,47.1,Low attendance,1637.49
+2026-11-08,1,Sunday,Weekend,Lunch,Veg Kurma,Curry,Veg,630,497,kg,44.43,25.58,18.85,42.4,Low attendance,1696.44
+2026-11-08,1,Sunday,Weekend,Lunch,Capsicum Fry,Dry Veg,Veg,630,497,kg,27.91,16.42,11.49,41.2,Low attendance,976.41
+2026-11-08,1,Sunday,Weekend,Lunch,Chicken Biryani,Rice Dish,Non-Veg,630,497,kg,94.94,84.57,10.37,10.9,Low attendance,1244.69
+2026-11-08,1,Sunday,Weekend,Lunch,Gulab Jamun,Sweet,Veg,630,497,kg,35.33,23.57,11.76,33.3,Low attendance,1881.24
+2026-11-08,1,Sunday,Weekend,Lunch,Curd,Dairy,Veg,630,497,kg,40.2,25.53,14.67,36.5,Low attendance,880.23
+2026-11-08,1,Sunday,Weekend,Lunch,Papad,Side,Veg,630,497,kg,6.88,4.29,2.58,37.6,Low attendance,258.31
+2026-11-08,1,Sunday,Weekend,Lunch,Salad,Side,Veg,630,497,kg,12.72,6.08,6.64,52.2,Low attendance,663.72
+2026-11-08,1,Sunday,Weekend,Lunch,Buttermilk,Beverage,Veg,630,497,L,67.74,39.65,28.09,41.5,Low attendance,983.06
+2026-11-08,1,Sunday,Weekend,Snack,Corn Chaat,Snack,Veg,351,264,kg,7.51,3.97,3.55,47.2,Low attendance,461.27
+2026-11-08,1,Sunday,Weekend,Snack,Veg Maggi,Snack,Veg,351,264,kg,24.14,18.4,5.74,23.8,Low attendance,746.55
+2026-11-08,1,Sunday,Weekend,Snack,French Fries,Snack,Veg,351,264,kg,13.73,10.73,3.0,21.9,Low attendance,390.12
+2026-11-08,1,Sunday,Weekend,Snack,Tea,Beverage,Veg,351,264,L,45.08,30.66,14.42,32.0,Low attendance,504.63
+2026-11-08,1,Sunday,Weekend,Snack,Coffee,Beverage,Veg,351,264,L,28.51,19.8,8.7,30.5,Low attendance,304.63
+2026-11-08,1,Sunday,Weekend,Dinner,Chapati,Bread,Veg,567,443,kg,46.69,29.06,17.63,37.8,Low attendance,1234.1
+2026-11-08,1,Sunday,Weekend,Dinner,Rice,Staple,Veg,567,443,kg,145.44,92.99,52.45,36.1,Low attendance,2360.25
+2026-11-08,1,Sunday,Weekend,Dinner,Mixed Dal,Gravy,Veg,567,443,kg,50.09,29.6,20.49,40.9,Low attendance,1126.95
+2026-11-08,1,Sunday,Weekend,Dinner,Rajma Masala,Curry,Veg,567,443,kg,36.01,22.71,13.3,36.9,Low attendance,1197.25
+2026-11-08,1,Sunday,Weekend,Dinner,Cabbage Poriyal,Dry Veg,Veg,567,443,kg,26.26,13.51,12.75,48.6,Low attendance,1083.97
+2026-11-08,1,Sunday,Weekend,Dinner,Khichdi,Rice Dish,Veg,567,443,kg,44.79,27.08,17.71,39.5,Low attendance,1328.44
+2026-11-08,1,Sunday,Weekend,Dinner,Curd,Dairy,Veg,567,443,kg,35.61,22.45,13.16,37.0,Low attendance,789.82
+2026-11-08,1,Sunday,Weekend,Dinner,Milk,Dairy,Veg,567,443,L,40.39,23.46,16.93,41.9,Low attendance,1015.69
+2026-11-09,2,Monday,Weekday,Breakfast,Sprouts,Protein,Veg,501,473,kg,7.27,4.19,3.09,42.4,Low demand / disliked,462.93
+2026-11-09,2,Monday,Weekday,Breakfast,Poori,Tiffin,Veg,501,473,kg,26.1,20.12,5.98,22.9,Plate leftover,358.7
+2026-11-09,2,Monday,Weekday,Breakfast,Set Dosa,Tiffin,Veg,501,473,kg,27.28,20.42,6.86,25.1,Overproduction,411.37
+2026-11-09,2,Monday,Weekday,Breakfast,Sambar,Gravy,Veg,501,473,kg,68.7,47.39,21.31,31.0,Overproduction,1172.23
+2026-11-09,2,Monday,Weekday,Breakfast,Coconut Chutney,Side,Veg,501,473,kg,14.35,11.34,3.01,21.0,Spoilage / leftover,301.33
+2026-11-09,2,Monday,Weekday,Breakfast,Potato Bhaji,Side,Veg,501,473,kg,22.49,16.45,6.05,26.9,Plate leftover,604.72
+2026-11-09,2,Monday,Weekday,Breakfast,Tea,Beverage,Veg,501,473,L,70.65,51.07,19.57,27.7,Overproduction,685.07
+2026-11-09,2,Monday,Weekday,Breakfast,Coffee,Beverage,Veg,501,473,L,45.39,32.0,13.38,29.5,Overproduction,468.36
+2026-11-09,2,Monday,Weekday,Breakfast,Bread Jam,Bread,Veg,501,473,kg,7.82,5.85,1.97,25.1,Plate leftover,137.66
+2026-11-09,2,Monday,Weekday,Lunch,Rice,Staple,Veg,683,713,kg,186.06,147.85,38.21,20.5,Overproduction,1719.47
+2026-11-09,2,Monday,Weekday,Lunch,Chapati,Bread,Veg,683,713,kg,59.66,47.07,12.59,21.1,Plate leftover,881.61
+2026-11-09,2,Monday,Weekday,Lunch,Dal Tadka,Gravy,Veg,683,713,kg,73.15,70.93,2.22,3.0,Plate leftover,122.22
+2026-11-09,2,Monday,Weekday,Lunch,Rasam,Gravy,Veg,683,713,kg,54.62,41.15,13.47,24.7,Overproduction,740.78
+2026-11-09,2,Monday,Weekday,Lunch,Mixed Veg Curry,Curry,Veg,683,713,kg,54.51,39.95,14.56,26.7,Overproduction,1310.36
+2026-11-09,2,Monday,Weekday,Lunch,Beans Poriyal,Dry Veg,Veg,683,713,kg,31.47,24.5,6.97,22.1,Plate leftover,592.34
+2026-11-09,2,Monday,Weekday,Lunch,Lemon Rice,Rice Dish,Veg,683,713,kg,72.28,62.63,9.65,13.4,Plate leftover,724.11
+2026-11-09,2,Monday,Weekday,Lunch,Curd,Dairy,Veg,683,713,kg,45.75,36.4,9.36,20.5,Overproduction,561.53
+2026-11-09,2,Monday,Weekday,Lunch,Papad,Side,Veg,683,713,kg,7.49,5.75,1.75,23.3,Overproduction,174.56
+2026-11-09,2,Monday,Weekday,Lunch,Salad,Side,Veg,683,713,kg,13.13,9.72,3.41,26.0,Low demand / disliked,341.28
+2026-11-09,2,Monday,Weekday,Lunch,Buttermilk,Beverage,Veg,683,713,L,67.64,59.21,8.43,12.5,Plate leftover,295.07
+2026-11-09,2,Monday,Weekday,Snack,Sprouts Chaat,Snack,Veg,409,399,kg,9.06,6.2,2.86,31.6,Low demand / disliked,371.78
+2026-11-09,2,Monday,Weekday,Snack,Vada Pav,Snack,Veg,409,399,kg,14.46,12.03,2.43,16.8,Plate leftover,316.53
+2026-11-09,2,Monday,Weekday,Snack,Tea,Beverage,Veg,409,399,L,58.33,44.08,14.25,24.4,Overproduction,498.73
+2026-11-09,2,Monday,Weekday,Snack,Coffee,Beverage,Veg,409,399,L,35.6,26.79,8.82,24.8,Plate leftover,308.55
+2026-11-09,2,Monday,Weekday,Dinner,Chapati,Bread,Veg,661,675,kg,59.3,52.8,6.5,11.0,Plate leftover,454.74
+2026-11-09,2,Monday,Weekday,Dinner,Rice,Staple,Veg,661,675,kg,168.43,147.48,20.95,12.4,Plate leftover,942.7
+2026-11-09,2,Monday,Weekday,Dinner,Sambar,Gravy,Veg,661,675,kg,80.36,75.91,4.45,5.5,Plate leftover,244.77
+2026-11-09,2,Monday,Weekday,Dinner,Palak Paneer,Curry,Veg,661,675,kg,31.69,26.22,5.47,17.3,Overproduction,492.69
+2026-11-09,2,Monday,Weekday,Dinner,Capsicum Fry,Dry Veg,Veg,661,675,kg,31.31,24.48,6.83,21.8,Low demand / disliked,580.36
+2026-11-09,2,Monday,Weekday,Dinner,Ragi Mudde,Staple,Veg,661,675,kg,30.2,19.96,10.23,33.9,Low demand / disliked,460.57
+2026-11-09,2,Monday,Weekday,Dinner,Curd,Dairy,Veg,661,675,kg,41.25,34.92,6.33,15.3,Plate leftover,379.57
+2026-11-09,2,Monday,Weekday,Dinner,Milk,Dairy,Veg,661,675,L,47.99,32.53,15.46,32.2,Low demand / disliked,927.72
+2026-11-10,2,Tuesday,Weekday,Breakfast,Kesari Bath,Sweet,Veg,486,439,kg,15.39,11.09,4.3,27.9,Plate leftover,687.42
+2026-11-10,2,Tuesday,Weekday,Breakfast,Idli,Tiffin,Veg,486,439,kg,42.59,34.94,7.64,18.0,Plate leftover,458.68
+2026-11-10,2,Tuesday,Weekday,Breakfast,Rava Idli,Tiffin,Veg,486,439,kg,31.1,20.89,10.21,32.8,Overproduction,612.47
+2026-11-10,2,Tuesday,Weekday,Breakfast,Omelette,Protein,Non-Veg,486,439,kg,14.41,12.22,2.19,15.2,Plate leftover,524.41
+2026-11-10,2,Tuesday,Weekday,Breakfast,Sambar,Gravy,Veg,486,439,kg,57.51,43.58,13.93,24.2,Plate leftover,766.2
+2026-11-10,2,Tuesday,Weekday,Breakfast,Coconut Chutney,Side,Veg,486,439,kg,15.41,10.08,5.33,34.6,Plate leftover,533.36
+2026-11-10,2,Tuesday,Weekday,Breakfast,Tea,Beverage,Veg,486,439,L,69.83,49.8,20.03,28.7,Overproduction,701.07
+2026-11-10,2,Tuesday,Weekday,Breakfast,Coffee,Beverage,Veg,486,439,L,41.81,28.13,13.67,32.7,Plate leftover,478.61
+2026-11-10,2,Tuesday,Weekday,Breakfast,Bread Jam,Bread,Veg,486,439,kg,7.78,5.65,2.13,27.3,Low demand / disliked,148.82
+2026-11-10,2,Tuesday,Weekday,Lunch,Rice,Staple,Veg,725,742,kg,182.09,165.4,16.69,9.2,Plate leftover,750.93
+2026-11-10,2,Tuesday,Weekday,Lunch,Chapati,Bread,Veg,725,742,kg,65.79,55.24,10.56,16.0,Plate leftover,738.92
+2026-11-10,2,Tuesday,Weekday,Lunch,Sambar,Gravy,Veg,725,742,kg,91.31,71.0,20.31,22.2,Plate leftover,1116.94
+2026-11-10,2,Tuesday,Weekday,Lunch,Chana Masala,Curry,Veg,725,742,kg,51.09,47.87,3.22,6.3,Overproduction,290.1
+2026-11-10,2,Tuesday,Weekday,Lunch,Carrot Beans Palya,Dry Veg,Veg,725,742,kg,32.39,23.15,9.24,28.5,Low demand / disliked,785.4
+2026-11-10,2,Tuesday,Weekday,Lunch,Curd,Dairy,Veg,725,742,kg,44.52,36.13,8.39,18.8,Plate leftover,503.45
+2026-11-10,2,Tuesday,Weekday,Lunch,Papad,Side,Veg,725,742,kg,7.49,6.5,0.99,13.2,Plate leftover,98.97
+2026-11-10,2,Tuesday,Weekday,Lunch,Salad,Side,Veg,725,742,kg,15.03,10.44,4.59,30.5,Low demand / disliked,458.92
+2026-11-10,2,Tuesday,Weekday,Lunch,Buttermilk,Beverage,Veg,725,742,L,76.7,61.96,14.74,19.2,Overproduction,515.83
+2026-11-10,2,Tuesday,Weekday,Snack,Biscuits,Snack,Veg,401,406,kg,3.96,3.39,0.57,14.4,Low demand / disliked,74.01
+2026-11-10,2,Tuesday,Weekday,Snack,Pani Puri,Snack,Veg,401,406,kg,14.12,12.51,1.61,11.4,Overproduction,209.15
+2026-11-10,2,Tuesday,Weekday,Snack,Tea,Beverage,Veg,401,406,L,53.67,41.59,12.08,22.5,Plate leftover,422.87
+2026-11-10,2,Tuesday,Weekday,Snack,Coffee,Beverage,Veg,401,406,L,34.13,27.75,6.38,18.7,Plate leftover,223.24
+2026-11-10,2,Tuesday,Weekday,Dinner,Chapati,Bread,Veg,670,607,kg,63.12,46.17,16.95,26.8,Overproduction,1186.35
+2026-11-10,2,Tuesday,Weekday,Dinner,Rice,Staple,Veg,670,607,kg,166.49,132.53,33.96,20.4,Plate leftover,1528.38
+2026-11-10,2,Tuesday,Weekday,Dinner,Dal Fry,Gravy,Veg,670,607,kg,71.6,58.49,13.11,18.3,Plate leftover,720.93
+2026-11-10,2,Tuesday,Weekday,Dinner,Chana Masala,Curry,Veg,670,607,kg,48.45,36.09,12.36,25.5,Overproduction,1112.03
+2026-11-10,2,Tuesday,Weekday,Dinner,Carrot Beans Palya,Dry Veg,Veg,670,607,kg,29.41,22.43,6.97,23.7,Low demand / disliked,592.78
+2026-11-10,2,Tuesday,Weekday,Dinner,Jeera Rice,Rice Dish,Veg,670,607,kg,68.61,48.75,19.86,29.0,Plate leftover,1489.73
+2026-11-10,2,Tuesday,Weekday,Dinner,Egg Curry,Curry,Non-Veg,670,607,kg,40.08,27.95,12.13,30.3,Plate leftover,1746.44
+2026-11-10,2,Tuesday,Weekday,Dinner,Curd,Dairy,Veg,670,607,kg,41.18,32.59,8.59,20.9,Plate leftover,515.29
+2026-11-10,2,Tuesday,Weekday,Dinner,Banana,Fruit,Veg,670,607,kg,22.2,16.91,5.29,23.8,Plate leftover,317.43
+2026-11-11,2,Wednesday,Weekday,Breakfast,Pongal,Tiffin,Veg,504,449,kg,42.67,25.78,16.89,39.6,Low attendance,1013.38
+2026-11-11,2,Wednesday,Weekday,Breakfast,Upma,Tiffin,Veg,504,449,kg,48.21,28.71,19.5,40.4,Low attendance,1169.92
+2026-11-11,2,Wednesday,Weekday,Breakfast,Bisibele Bath,Rice Dish,Veg,504,449,kg,47.6,32.81,14.79,31.1,Low attendance,1109.37
+2026-11-11,2,Wednesday,Weekday,Breakfast,Sambar,Gravy,Veg,504,449,kg,66.2,53.21,12.99,19.6,Low attendance,714.41
+2026-11-11,2,Wednesday,Weekday,Breakfast,Coconut Chutney,Side,Veg,504,449,kg,15.76,10.71,5.05,32.1,Low attendance,505.32
+2026-11-11,2,Wednesday,Weekday,Breakfast,Tea,Beverage,Veg,504,449,L,68.52,50.84,17.68,25.8,Low attendance,618.87
+2026-11-11,2,Wednesday,Weekday,Breakfast,Coffee,Beverage,Veg,504,449,L,40.05,30.12,9.93,24.8,Low attendance,347.45
+2026-11-11,2,Wednesday,Weekday,Breakfast,Bread Jam,Bread,Veg,504,449,kg,9.22,6.28,2.94,31.9,Low attendance,206.01
+2026-11-11,2,Wednesday,Weekday,Lunch,Rice,Staple,Veg,685,710,kg,180.68,142.21,38.47,21.3,Overproduction,1731.3
+2026-11-11,2,Wednesday,Weekday,Lunch,Chapati,Bread,Veg,685,710,kg,64.9,50.65,14.24,21.9,Overproduction,997.12
+2026-11-11,2,Wednesday,Weekday,Lunch,Dal Fry,Gravy,Veg,685,710,kg,78.72,63.89,14.83,18.8,Overproduction,815.67
+2026-11-11,2,Wednesday,Weekday,Lunch,Rasam,Gravy,Veg,685,710,kg,51.55,44.32,7.23,14.0,Plate leftover,397.77
+2026-11-11,2,Wednesday,Weekday,Lunch,Kadai Veg,Curry,Veg,685,710,kg,40.94,29.91,11.03,26.9,Overproduction,992.71
+2026-11-11,2,Wednesday,Weekday,Lunch,Beetroot Palya,Dry Veg,Veg,685,710,kg,31.65,22.79,8.86,28.0,Low demand / disliked,752.71
+2026-11-11,2,Wednesday,Weekday,Lunch,Veg Biryani,Rice Dish,Veg,685,710,kg,107.76,106.4,1.37,1.3,Minimal / sold out,102.48
+2026-11-11,2,Wednesday,Weekday,Lunch,Egg Curry,Curry,Non-Veg,685,710,kg,41.41,37.65,3.76,9.1,Spoilage / leftover,541.38
+2026-11-11,2,Wednesday,Weekday,Lunch,Curd,Dairy,Veg,685,710,kg,44.48,38.56,5.92,13.3,Overproduction,355.25
+2026-11-11,2,Wednesday,Weekday,Lunch,Papad,Side,Veg,685,710,kg,6.71,6.28,0.43,6.4,Plate leftover,42.62
+2026-11-11,2,Wednesday,Weekday,Lunch,Salad,Side,Veg,685,710,kg,12.79,9.14,3.66,28.6,Low demand / disliked,365.58
+2026-11-11,2,Wednesday,Weekday,Lunch,Buttermilk,Beverage,Veg,685,710,L,64.46,54.82,9.64,14.9,Spoilage / leftover,337.29
+2026-11-11,2,Wednesday,Weekday,Snack,Samosa,Snack,Veg,397,358,kg,16.94,12.71,4.23,25.0,Overproduction,550.15
+2026-11-11,2,Wednesday,Weekday,Snack,Pakoda,Snack,Veg,397,358,kg,10.38,7.49,2.89,27.9,Plate leftover,375.98
+2026-11-11,2,Wednesday,Weekday,Snack,Tea,Beverage,Veg,397,358,L,50.34,39.37,10.97,21.8,Plate leftover,383.94
+2026-11-11,2,Wednesday,Weekday,Snack,Coffee,Beverage,Veg,397,358,L,33.88,26.03,7.85,23.2,Plate leftover,274.61
+2026-11-11,2,Wednesday,Weekday,Dinner,Chapati,Bread,Veg,650,690,kg,53.98,46.95,7.04,13.0,Plate leftover,492.54
+2026-11-11,2,Wednesday,Weekday,Dinner,Rice,Staple,Veg,650,690,kg,170.08,142.96,27.12,15.9,Plate leftover,1220.41
+2026-11-11,2,Wednesday,Weekday,Dinner,Dal Tadka,Gravy,Veg,650,690,kg,71.28,60.12,11.16,15.7,Plate leftover,614.03
+2026-11-11,2,Wednesday,Weekday,Dinner,Mixed Veg Curry,Curry,Veg,650,690,kg,51.86,41.48,10.38,20.0,Overproduction,934.06
+2026-11-11,2,Wednesday,Weekday,Dinner,Beetroot Palya,Dry Veg,Veg,650,690,kg,29.83,20.85,8.97,30.1,Plate leftover,762.64
+2026-11-11,2,Wednesday,Weekday,Dinner,Khichdi,Rice Dish,Veg,650,690,kg,55.39,42.13,13.26,23.9,Plate leftover,994.42
+2026-11-11,2,Wednesday,Weekday,Dinner,Curd,Dairy,Veg,650,690,kg,41.81,36.42,5.39,12.9,Plate leftover,323.16
+2026-11-12,2,Thursday,Weekday,Breakfast,Set Dosa,Tiffin,Veg,490,469,kg,26.79,21.07,5.72,21.3,Overproduction,343.11
+2026-11-12,2,Thursday,Weekday,Breakfast,Vada,Tiffin,Veg,490,469,kg,21.29,15.06,6.23,29.3,Overproduction,373.79
+2026-11-12,2,Thursday,Weekday,Breakfast,Khara Bath,Tiffin,Veg,490,469,kg,35.21,25.23,9.98,28.3,Low demand / disliked,598.84
+2026-11-12,2,Thursday,Weekday,Breakfast,Omelette,Protein,Non-Veg,490,469,kg,16.1,11.8,4.31,26.8,Overproduction,1034.01
+2026-11-12,2,Thursday,Weekday,Breakfast,Sambar,Gravy,Veg,490,469,kg,60.49,48.54,11.95,19.8,Plate leftover,657.39
+2026-11-12,2,Thursday,Weekday,Breakfast,Coconut Chutney,Side,Veg,490,469,kg,16.05,12.56,3.49,21.7,Overproduction,348.83
+2026-11-12,2,Thursday,Weekday,Breakfast,Tea,Beverage,Veg,490,469,L,67.67,48.95,18.71,27.7,Plate leftover,654.95
+2026-11-12,2,Thursday,Weekday,Breakfast,Coffee,Beverage,Veg,490,469,L,42.03,33.31,8.71,20.7,Plate leftover,305.0
+2026-11-12,2,Thursday,Weekday,Breakfast,Bread Jam,Bread,Veg,490,469,kg,8.56,5.46,3.1,36.2,Plate leftover,217.05
+2026-11-12,2,Thursday,Weekday,Lunch,Rice,Staple,Veg,691,764,kg,177.22,165.22,12.0,6.8,Plate leftover,539.96
+2026-11-12,2,Thursday,Weekday,Lunch,Chapati,Bread,Veg,691,764,kg,61.27,59.35,1.91,3.1,Plate leftover,133.82
+2026-11-12,2,Thursday,Weekday,Lunch,Mixed Dal,Gravy,Veg,691,764,kg,68.39,59.04,9.35,13.7,Overproduction,514.45
+2026-11-12,2,Thursday,Weekday,Lunch,Mixed Veg Curry,Curry,Veg,691,764,kg,55.09,41.03,14.06,25.5,Overproduction,1265.6
+2026-11-12,2,Thursday,Weekday,Lunch,Beans Poriyal,Dry Veg,Veg,691,764,kg,31.1,27.62,3.48,11.2,Low demand / disliked,295.67
+2026-11-12,2,Thursday,Weekday,Lunch,Gulab Jamun,Sweet,Veg,691,764,kg,39.96,39.12,0.84,2.1,Minimal / sold out,134.5
+2026-11-12,2,Thursday,Weekday,Lunch,Curd,Dairy,Veg,691,764,kg,41.19,36.33,4.86,11.8,Plate leftover,291.54
+2026-11-12,2,Thursday,Weekday,Lunch,Papad,Side,Veg,691,764,kg,6.98,6.49,0.49,7.0,Plate leftover,49.01
+2026-11-12,2,Thursday,Weekday,Lunch,Salad,Side,Veg,691,764,kg,14.19,9.96,4.23,29.8,Low demand / disliked,423.02
+2026-11-12,2,Thursday,Weekday,Lunch,Buttermilk,Beverage,Veg,691,764,L,73.66,67.75,5.91,8.0,Overproduction,206.82
+2026-11-12,2,Thursday,Weekday,Snack,Vada Pav,Snack,Veg,404,378,kg,14.6,11.44,3.16,21.6,Plate leftover,410.74
+2026-11-12,2,Thursday,Weekday,Snack,Onion Bajji,Snack,Veg,404,378,kg,10.84,8.12,2.72,25.1,Plate leftover,354.04
+2026-11-12,2,Thursday,Weekday,Snack,Tea,Beverage,Veg,404,378,L,53.7,40.45,13.25,24.7,Plate leftover,463.86
+2026-11-12,2,Thursday,Weekday,Snack,Coffee,Beverage,Veg,404,378,L,34.48,27.59,6.89,20.0,Plate leftover,241.12
+2026-11-12,2,Thursday,Weekday,Dinner,Chapati,Bread,Veg,674,615,kg,57.68,47.65,10.02,17.4,Plate leftover,701.74
+2026-11-12,2,Thursday,Weekday,Dinner,Rice,Staple,Veg,674,615,kg,179.75,137.11,42.64,23.7,Overproduction,1918.75
+2026-11-12,2,Thursday,Weekday,Dinner,Sambar,Gravy,Veg,674,615,kg,80.07,59.68,20.39,25.5,Plate leftover,1121.31
+2026-11-12,2,Thursday,Weekday,Dinner,Rajma Masala,Curry,Veg,674,615,kg,38.37,29.5,8.87,23.1,Plate leftover,798.67
+2026-11-12,2,Thursday,Weekday,Dinner,Cabbage Poriyal,Dry Veg,Veg,674,615,kg,29.13,18.68,10.46,35.9,Plate leftover,888.76
+2026-11-12,2,Thursday,Weekday,Dinner,Veg Pulao,Rice Dish,Veg,674,615,kg,70.62,56.76,13.86,19.6,Plate leftover,1039.19
+2026-11-12,2,Thursday,Weekday,Dinner,Curd,Dairy,Veg,674,615,kg,44.46,29.39,15.07,33.9,Overproduction,904.05
+2026-11-12,2,Thursday,Weekday,Dinner,Milk,Dairy,Veg,674,615,L,42.39,33.87,8.52,20.1,Low demand / disliked,511.26
+2026-11-13,2,Friday,Weekday,Breakfast,Rava Idli,Tiffin,Veg,482,530,kg,27.44,23.99,3.45,12.6,Plate leftover,206.94
+2026-11-13,2,Friday,Weekday,Breakfast,Chapati Kurma,Tiffin,Veg,482,530,kg,31.73,26.92,4.81,15.2,Plate leftover,288.89
+2026-11-13,2,Friday,Weekday,Breakfast,Poha,Tiffin,Veg,482,530,kg,28.33,24.31,4.02,14.2,Low demand / disliked,241.39
+2026-11-13,2,Friday,Weekday,Breakfast,Sambar,Gravy,Veg,482,530,kg,59.07,55.42,3.64,6.2,Plate leftover,200.35
+2026-11-13,2,Friday,Weekday,Breakfast,Coconut Chutney,Side,Veg,482,530,kg,15.02,14.5,0.52,3.5,Plate leftover,52.08
+2026-11-13,2,Friday,Weekday,Breakfast,Tea,Beverage,Veg,482,530,L,61.5,60.12,1.37,2.2,Minimal / sold out,48.02
+2026-11-13,2,Friday,Weekday,Breakfast,Coffee,Beverage,Veg,482,530,L,43.86,37.83,6.03,13.8,Overproduction,211.15
+2026-11-13,2,Friday,Weekday,Breakfast,Bread Jam,Bread,Veg,482,530,kg,8.25,6.05,2.2,26.6,Low demand / disliked,153.76
+2026-11-13,2,Friday,Weekday,Lunch,Rice,Staple,Veg,720,771,kg,169.73,151.95,17.78,10.5,Plate leftover,800.09
+2026-11-13,2,Friday,Weekday,Lunch,Chapati,Bread,Veg,720,771,kg,58.62,49.32,9.3,15.9,Plate leftover,650.77
+2026-11-13,2,Friday,Weekday,Lunch,Moong Dal,Gravy,Veg,720,771,kg,71.87,51.22,20.65,28.7,Overproduction,1135.7
+2026-11-13,2,Friday,Weekday,Lunch,Rasam,Gravy,Veg,720,771,kg,54.5,46.73,7.77,14.3,Plate leftover,427.39
+2026-11-13,2,Friday,Weekday,Lunch,Veg Kurma,Curry,Veg,720,771,kg,45.23,41.93,3.3,7.3,Plate leftover,296.56
+2026-11-13,2,Friday,Weekday,Lunch,Capsicum Fry,Dry Veg,Veg,720,771,kg,31.57,28.5,3.07,9.7,Low demand / disliked,260.55
+2026-11-13,2,Friday,Weekday,Lunch,Coconut Rice,Rice Dish,Veg,720,771,kg,73.39,51.84,21.55,29.4,Plate leftover,1616.62
+2026-11-13,2,Friday,Weekday,Lunch,Fish Fry,Protein,Non-Veg,720,771,kg,34.38,32.3,2.08,6.0,Overproduction,498.01
+2026-11-13,2,Friday,Weekday,Lunch,Curd,Dairy,Veg,720,771,kg,42.88,35.0,7.89,18.4,Spoilage / leftover,473.14
+2026-11-13,2,Friday,Weekday,Lunch,Papad,Side,Veg,720,771,kg,7.34,6.85,0.48,6.6,Plate leftover,48.25
+2026-11-13,2,Friday,Weekday,Lunch,Salad,Side,Veg,720,771,kg,13.8,9.99,3.8,27.6,Low demand / disliked,380.43
+2026-11-13,2,Friday,Weekday,Lunch,Buttermilk,Beverage,Veg,720,771,L,69.34,60.67,8.67,12.5,Spoilage / leftover,303.3
+2026-11-13,2,Friday,Weekday,Snack,Veg Cutlet,Snack,Veg,398,360,kg,9.58,5.7,3.88,40.5,Overproduction,503.8
+2026-11-13,2,Friday,Weekday,Snack,Sandwich,Snack,Veg,398,360,kg,12.59,11.07,1.52,12.1,Plate leftover,198.12
+2026-11-13,2,Friday,Weekday,Snack,Tea,Beverage,Veg,398,360,L,50.03,42.99,7.04,14.1,Plate leftover,246.55
+2026-11-13,2,Friday,Weekday,Snack,Coffee,Beverage,Veg,398,360,L,35.21,27.04,8.18,23.2,Overproduction,286.21
+2026-11-13,2,Friday,Weekday,Dinner,Chapati,Bread,Veg,637,626,kg,56.14,48.07,8.07,14.4,Plate leftover,564.78
+2026-11-13,2,Friday,Weekday,Dinner,Rice,Staple,Veg,637,626,kg,165.03,127.01,38.01,23.0,Plate leftover,1710.62
+2026-11-13,2,Friday,Weekday,Dinner,Mixed Dal,Gravy,Veg,637,626,kg,55.29,48.33,6.96,12.6,Plate leftover,382.92
+2026-11-13,2,Friday,Weekday,Dinner,Mushroom Masala,Curry,Veg,637,626,kg,25.16,21.58,3.58,14.2,Plate leftover,322.14
+2026-11-13,2,Friday,Weekday,Dinner,Beans Poriyal,Dry Veg,Veg,637,626,kg,29.64,19.26,10.38,35.0,Low demand / disliked,882.21
+2026-11-13,2,Friday,Weekday,Dinner,Lemon Rice,Rice Dish,Veg,637,626,kg,76.27,51.83,24.44,32.0,Overproduction,1833.08
+2026-11-13,2,Friday,Weekday,Dinner,Curd,Dairy,Veg,637,626,kg,41.97,33.87,8.09,19.3,Overproduction,485.54
+2026-11-13,2,Friday,Weekday,Dinner,Banana,Fruit,Veg,637,626,kg,23.26,18.37,4.9,21.1,Overproduction,293.85
+2026-11-14,2,Saturday,Weekend,Breakfast,Bisibele Bath,Rice Dish,Veg,469,419,kg,49.97,36.73,13.25,26.5,Low attendance,993.46
+2026-11-14,2,Saturday,Weekend,Breakfast,Pongal,Tiffin,Veg,469,419,kg,38.83,25.14,13.69,35.2,Low attendance,821.2
+2026-11-14,2,Saturday,Weekend,Breakfast,Boiled Eggs,Protein,Non-Veg,469,419,kg,15.31,12.07,3.24,21.1,Low attendance,776.67
+2026-11-14,2,Saturday,Weekend,Breakfast,Sambar,Gravy,Veg,469,419,kg,61.37,44.61,16.75,27.3,Low attendance,921.45
+2026-11-14,2,Saturday,Weekend,Breakfast,Coconut Chutney,Side,Veg,469,419,kg,14.03,11.69,2.34,16.7,Low attendance,234.45
+2026-11-14,2,Saturday,Weekend,Breakfast,Tea,Beverage,Veg,469,419,L,62.65,50.08,12.58,20.1,Low attendance,440.16
+2026-11-14,2,Saturday,Weekend,Breakfast,Coffee,Beverage,Veg,469,419,L,37.66,26.87,10.79,28.7,Low attendance,377.63
+2026-11-14,2,Saturday,Weekend,Breakfast,Bread Jam,Bread,Veg,469,419,kg,8.09,5.61,2.48,30.7,Low attendance,173.89
+2026-11-14,2,Saturday,Weekend,Lunch,Rice,Staple,Veg,663,620,kg,158.74,132.99,25.76,16.2,Plate leftover,1159.0
+2026-11-14,2,Saturday,Weekend,Lunch,Chapati,Bread,Veg,663,620,kg,55.22,46.27,8.95,16.2,Plate leftover,626.45
+2026-11-14,2,Saturday,Weekend,Lunch,Dal Fry,Gravy,Veg,663,620,kg,69.13,53.26,15.87,23.0,Plate leftover,872.88
+2026-11-14,2,Saturday,Weekend,Lunch,Rasam,Gravy,Veg,663,620,kg,53.21,39.01,14.2,26.7,Overproduction,781.2
+2026-11-14,2,Saturday,Weekend,Lunch,Palak Paneer,Curry,Veg,663,620,kg,30.42,22.18,8.24,27.1,Plate leftover,741.27
+2026-11-14,2,Saturday,Weekend,Lunch,Cabbage Poriyal,Dry Veg,Veg,663,620,kg,27.87,21.13,6.74,24.2,Plate leftover,572.53
+2026-11-14,2,Saturday,Weekend,Lunch,Curd,Dairy,Veg,663,620,kg,41.78,31.11,10.67,25.5,Spoilage / leftover,640.09
+2026-11-14,2,Saturday,Weekend,Lunch,Papad,Side,Veg,663,620,kg,6.34,5.47,0.86,13.6,Plate leftover,86.05
+2026-11-14,2,Saturday,Weekend,Lunch,Salad,Side,Veg,663,620,kg,12.29,7.75,4.54,36.9,Low demand / disliked,453.83
+2026-11-14,2,Saturday,Weekend,Lunch,Buttermilk,Beverage,Veg,663,620,L,63.97,54.71,9.25,14.5,Plate leftover,323.92
+2026-11-14,2,Saturday,Weekend,Snack,Sprouts Chaat,Snack,Veg,381,373,kg,8.57,6.61,1.96,22.8,Plate leftover,254.47
+2026-11-14,2,Saturday,Weekend,Snack,Murukku,Snack,Veg,381,373,kg,2.54,1.71,0.83,32.8,Low demand / disliked,108.36
+2026-11-14,2,Saturday,Weekend,Snack,Mirchi Bajji,Snack,Veg,381,373,kg,9.1,6.31,2.78,30.6,Overproduction,361.81
+2026-11-14,2,Saturday,Weekend,Snack,Egg Puff,Snack,Non-Veg,381,373,kg,7.25,6.25,1.0,13.8,Plate leftover,207.87
+2026-11-14,2,Saturday,Weekend,Snack,Tea,Beverage,Veg,381,373,L,48.05,37.05,11.0,22.9,Plate leftover,385.14
+2026-11-14,2,Saturday,Weekend,Snack,Coffee,Beverage,Veg,381,373,L,30.81,26.16,4.65,15.1,Plate leftover,162.76
+2026-11-14,2,Saturday,Weekend,Dinner,Chapati,Bread,Veg,613,564,kg,52.6,38.08,14.52,27.6,Plate leftover,1016.39
+2026-11-14,2,Saturday,Weekend,Dinner,Rice,Staple,Veg,613,564,kg,150.78,114.68,36.1,23.9,Plate leftover,1624.33
+2026-11-14,2,Saturday,Weekend,Dinner,Dal Fry,Gravy,Veg,613,564,kg,65.61,48.17,17.43,26.6,Plate leftover,958.88
+2026-11-14,2,Saturday,Weekend,Dinner,Paneer Butter Masala,Curry,Veg,613,564,kg,32.39,25.62,6.77,20.9,Overproduction,609.7
+2026-11-14,2,Saturday,Weekend,Dinner,Beetroot Palya,Dry Veg,Veg,613,564,kg,29.83,15.0,14.83,49.7,Overproduction,1260.13
+2026-11-14,2,Saturday,Weekend,Dinner,Khichdi,Rice Dish,Veg,613,564,kg,51.82,29.36,22.46,43.3,Plate leftover,1684.82
+2026-11-14,2,Saturday,Weekend,Dinner,Chicken Gravy,Curry,Non-Veg,613,564,kg,51.74,46.32,5.43,10.5,Plate leftover,781.34
+2026-11-14,2,Saturday,Weekend,Dinner,Curd,Dairy,Veg,613,564,kg,40.28,27.67,12.61,31.3,Overproduction,756.43
+2026-11-15,2,Sunday,Weekend,Breakfast,Dosa,Tiffin,Veg,433,262,kg,28.18,14.74,13.44,47.7,Low attendance,806.66
+2026-11-15,2,Sunday,Weekend,Breakfast,Upma,Tiffin,Veg,433,262,kg,38.21,15.34,22.87,59.9,Low attendance,1372.4
+2026-11-15,2,Sunday,Weekend,Breakfast,Sambar,Gravy,Veg,433,262,kg,52.05,27.27,24.78,47.6,Low attendance,1362.83
+2026-11-15,2,Sunday,Weekend,Breakfast,Coconut Chutney,Side,Veg,433,262,kg,12.56,6.61,5.96,47.4,Low attendance,595.77
+2026-11-15,2,Sunday,Weekend,Breakfast,Tea,Beverage,Veg,433,262,L,60.13,32.06,28.07,46.7,Low attendance,982.57
+2026-11-15,2,Sunday,Weekend,Breakfast,Coffee,Beverage,Veg,433,262,L,39.54,17.69,21.85,55.3,Low attendance,764.8
+2026-11-15,2,Sunday,Weekend,Breakfast,Bread Jam,Bread,Veg,433,262,kg,7.76,3.0,4.76,61.4,Low attendance,333.41
+2026-11-15,2,Sunday,Weekend,Lunch,Rice,Staple,Veg,619,513,kg,146.5,104.25,42.25,28.8,Low attendance,1901.07
+2026-11-15,2,Sunday,Weekend,Lunch,Chapati,Bread,Veg,619,513,kg,56.58,39.44,17.13,30.3,Low attendance,1199.32
+2026-11-15,2,Sunday,Weekend,Lunch,Dal Tadka,Gravy,Veg,619,513,kg,64.67,45.1,19.57,30.3,Low attendance,1076.16
+2026-11-15,2,Sunday,Weekend,Lunch,Aloo Gobi,Curry,Veg,619,513,kg,38.61,27.05,11.56,29.9,Low attendance,1040.17
+2026-11-15,2,Sunday,Weekend,Lunch,Beans Poriyal,Dry Veg,Veg,619,513,kg,27.93,19.09,8.84,31.6,Low attendance,751.3
+2026-11-15,2,Sunday,Weekend,Lunch,Chicken Biryani,Rice Dish,Non-Veg,619,513,kg,100.15,79.94,20.2,20.2,Low attendance,2424.52
+2026-11-15,2,Sunday,Weekend,Lunch,Payasam,Sweet,Veg,619,513,kg,32.25,22.49,9.76,30.3,Low attendance,1561.53
+2026-11-15,2,Sunday,Weekend,Lunch,Curd,Dairy,Veg,619,513,kg,40.57,26.17,14.4,35.5,Low attendance,864.08
+2026-11-15,2,Sunday,Weekend,Lunch,Papad,Side,Veg,619,513,kg,6.48,4.18,2.29,35.4,Low attendance,229.21
+2026-11-15,2,Sunday,Weekend,Lunch,Salad,Side,Veg,619,513,kg,12.11,6.95,5.15,42.5,Low attendance,515.07
+2026-11-15,2,Sunday,Weekend,Lunch,Buttermilk,Beverage,Veg,619,513,L,65.01,45.51,19.5,30.0,Low attendance,682.62
+2026-11-15,2,Sunday,Weekend,Snack,Pakoda,Snack,Veg,354,276,kg,9.23,6.32,2.9,31.5,Low attendance,377.46
+2026-11-15,2,Sunday,Weekend,Snack,Samosa,Snack,Veg,354,276,kg,12.97,10.94,2.03,15.7,Low attendance,264.12
+2026-11-15,2,Sunday,Weekend,Snack,Veg Puff,Snack,Veg,354,276,kg,9.55,5.73,3.82,40.0,Low attendance,496.18
+2026-11-15,2,Sunday,Weekend,Snack,Tea,Beverage,Veg,354,276,L,49.72,31.65,18.07,36.3,Low attendance,632.51
+2026-11-15,2,Sunday,Weekend,Snack,Coffee,Beverage,Veg,354,276,L,28.97,19.58,9.39,32.4,Low attendance,328.82
+2026-11-15,2,Sunday,Weekend,Dinner,Chapati,Bread,Veg,560,445,kg,48.08,30.29,17.79,37.0,Low attendance,1245.35
+2026-11-15,2,Sunday,Weekend,Dinner,Rice,Staple,Veg,560,445,kg,135.65,95.01,40.64,30.0,Low attendance,1828.79
+2026-11-15,2,Sunday,Weekend,Dinner,Moong Dal,Gravy,Veg,560,445,kg,53.65,28.91,24.73,46.1,Low attendance,1360.32
+2026-11-15,2,Sunday,Weekend,Dinner,Soya Chunks Curry,Curry,Veg,560,445,kg,24.3,12.66,11.65,47.9,Low attendance,1048.06
+2026-11-15,2,Sunday,Weekend,Dinner,Gobi Fry,Dry Veg,Veg,560,445,kg,27.01,17.63,9.38,34.7,Low attendance,797.38
+2026-11-15,2,Sunday,Weekend,Dinner,Veg Fried Rice,Rice Dish,Veg,560,445,kg,78.46,60.2,18.26,23.3,Low attendance,1369.28
+2026-11-15,2,Sunday,Weekend,Dinner,Curd,Dairy,Veg,560,445,kg,32.28,21.2,11.08,34.3,Low attendance,664.94
+2026-11-15,2,Sunday,Weekend,Dinner,Milk,Dairy,Veg,560,445,L,36.84,23.2,13.64,37.0,Low attendance,818.28
+2026-11-16,3,Monday,Weekday,Breakfast,Masala Dosa,Tiffin,Veg,493,469,kg,36.25,33.41,2.84,7.8,Plate leftover,170.37
+2026-11-16,3,Monday,Weekday,Breakfast,Poori,Tiffin,Veg,493,469,kg,27.43,22.87,4.56,16.6,Plate leftover,273.71
+2026-11-16,3,Monday,Weekday,Breakfast,Kesari Bath,Sweet,Veg,493,469,kg,15.84,12.38,3.45,21.8,Plate leftover,552.6
+2026-11-16,3,Monday,Weekday,Breakfast,Sambar,Gravy,Veg,493,469,kg,63.0,49.05,13.94,22.1,Plate leftover,766.97
+2026-11-16,3,Monday,Weekday,Breakfast,Coconut Chutney,Side,Veg,493,469,kg,14.71,13.29,1.41,9.6,Plate leftover,141.12
+2026-11-16,3,Monday,Weekday,Breakfast,Potato Bhaji,Side,Veg,493,469,kg,20.91,15.94,4.97,23.8,Plate leftover,496.9
+2026-11-16,3,Monday,Weekday,Breakfast,Tea,Beverage,Veg,493,469,L,67.9,53.32,14.58,21.5,Plate leftover,510.2
+2026-11-16,3,Monday,Weekday,Breakfast,Coffee,Beverage,Veg,493,469,L,38.65,35.44,3.21,8.3,Plate leftover,112.33
+2026-11-16,3,Monday,Weekday,Breakfast,Bread Jam,Bread,Veg,493,469,kg,7.91,5.33,2.58,32.6,Plate leftover,180.59
+2026-11-16,3,Monday,Weekday,Lunch,Rice,Staple,Veg,709,743,kg,193.45,146.37,47.08,24.3,Overproduction,2118.57
+2026-11-16,3,Monday,Weekday,Lunch,Chapati,Bread,Veg,709,743,kg,60.11,50.76,9.35,15.6,Plate leftover,654.73
+2026-11-16,3,Monday,Weekday,Lunch,Mixed Dal,Gravy,Veg,709,743,kg,62.34,57.72,4.62,7.4,Plate leftover,254.19
+2026-11-16,3,Monday,Weekday,Lunch,Rasam,Gravy,Veg,709,743,kg,55.5,40.9,14.6,26.3,Overproduction,802.89
+2026-11-16,3,Monday,Weekday,Lunch,Potato Curry,Curry,Veg,709,743,kg,53.67,49.51,4.16,7.7,Plate leftover,374.27
+2026-11-16,3,Monday,Weekday,Lunch,Beetroot Palya,Dry Veg,Veg,709,743,kg,31.66,23.23,8.43,26.6,Low demand / disliked,716.55
+2026-11-16,3,Monday,Weekday,Lunch,Chitranna,Rice Dish,Veg,709,743,kg,66.84,53.9,12.94,19.4,Low demand / disliked,970.47
+2026-11-16,3,Monday,Weekday,Lunch,Curd,Dairy,Veg,709,743,kg,44.74,33.96,10.78,24.1,Plate leftover,646.98
+2026-11-16,3,Monday,Weekday,Lunch,Papad,Side,Veg,709,743,kg,7.73,6.84,0.89,11.5,Overproduction,88.82
+2026-11-16,3,Monday,Weekday,Lunch,Salad,Side,Veg,709,743,kg,13.55,9.82,3.73,27.5,Plate leftover,372.66
+2026-11-16,3,Monday,Weekday,Lunch,Buttermilk,Beverage,Veg,709,743,L,70.89,57.27,13.62,19.2,Spoilage / leftover,476.77
+2026-11-16,3,Monday,Weekday,Snack,Veg Cutlet,Snack,Veg,400,404,kg,8.37,6.25,2.12,25.4,Low demand / disliked,276.06
+2026-11-16,3,Monday,Weekday,Snack,French Fries,Snack,Veg,400,404,kg,16.1,14.57,1.53,9.5,Plate leftover,198.9
+2026-11-16,3,Monday,Weekday,Snack,Tea,Beverage,Veg,400,404,L,55.02,48.57,6.45,11.7,Plate leftover,225.63
+2026-11-16,3,Monday,Weekday,Snack,Coffee,Beverage,Veg,400,404,L,35.71,26.13,9.58,26.8,Overproduction,335.42
+2026-11-16,3,Monday,Weekday,Dinner,Chapati,Bread,Veg,666,602,kg,59.31,46.09,13.22,22.3,Plate leftover,925.5
+2026-11-16,3,Monday,Weekday,Dinner,Rice,Staple,Veg,666,602,kg,165.86,118.42,47.44,28.6,Plate leftover,2134.68
+2026-11-16,3,Monday,Weekday,Dinner,Sambar,Gravy,Veg,666,602,kg,79.64,67.19,12.44,15.6,Plate leftover,684.37
+2026-11-16,3,Monday,Weekday,Dinner,Rajma Masala,Curry,Veg,666,602,kg,38.37,28.42,9.95,25.9,Plate leftover,895.06
+2026-11-16,3,Monday,Weekday,Dinner,Bhindi Fry,Dry Veg,Veg,666,602,kg,28.53,21.72,6.81,23.9,Plate leftover,578.48
+2026-11-16,3,Monday,Weekday,Dinner,Veg Noodles,Rice Dish,Veg,666,602,kg,85.6,66.26,19.34,22.6,Plate leftover,1450.46
+2026-11-16,3,Monday,Weekday,Dinner,Curd,Dairy,Veg,666,602,kg,42.69,28.83,13.87,32.5,Plate leftover,831.99
+2026-11-16,3,Monday,Weekday,Dinner,Milk,Dairy,Veg,666,602,L,47.29,32.63,14.66,31.0,Low demand / disliked,879.46
+2026-11-17,3,Tuesday,Weekday,Breakfast,Idli,Tiffin,Veg,489,517,kg,48.62,36.42,12.2,25.1,Overproduction,731.9
+2026-11-17,3,Tuesday,Weekday,Breakfast,Rava Idli,Tiffin,Veg,489,517,kg,29.99,23.95,6.04,20.1,Plate leftover,362.23
+2026-11-17,3,Tuesday,Weekday,Breakfast,Poha,Tiffin,Veg,489,517,kg,30.04,23.65,6.39,21.3,Plate leftover,383.4
+2026-11-17,3,Tuesday,Weekday,Breakfast,Omelette,Protein,Non-Veg,489,517,kg,13.88,13.59,0.29,2.1,Minimal / sold out,70.41
+2026-11-17,3,Tuesday,Weekday,Breakfast,Sambar,Gravy,Veg,489,517,kg,63.97,56.38,7.59,11.9,Plate leftover,417.57
+2026-11-17,3,Tuesday,Weekday,Breakfast,Coconut Chutney,Side,Veg,489,517,kg,16.15,13.73,2.42,15.0,Overproduction,242.27
+2026-11-17,3,Tuesday,Weekday,Breakfast,Tea,Beverage,Veg,489,517,L,67.46,63.22,4.24,6.3,Plate leftover,148.29
+2026-11-17,3,Tuesday,Weekday,Breakfast,Coffee,Beverage,Veg,489,517,L,44.28,36.8,7.48,16.9,Overproduction,261.7
+2026-11-17,3,Tuesday,Weekday,Breakfast,Bread Jam,Bread,Veg,489,517,kg,7.65,5.98,1.67,21.8,Plate leftover,116.71
+2026-11-17,3,Tuesday,Weekday,Lunch,Rice,Staple,Veg,718,729,kg,195.51,164.91,30.59,15.6,Overproduction,1376.77
+2026-11-17,3,Tuesday,Weekday,Lunch,Chapati,Bread,Veg,718,729,kg,58.9,48.37,10.52,17.9,Plate leftover,736.5
+2026-11-17,3,Tuesday,Weekday,Lunch,Dal Fry,Gravy,Veg,718,729,kg,78.96,68.52,10.44,13.2,Plate leftover,573.98
+2026-11-17,3,Tuesday,Weekday,Lunch,Palak Paneer,Curry,Veg,718,729,kg,33.14,23.23,9.9,29.9,Plate leftover,891.44
+2026-11-17,3,Tuesday,Weekday,Lunch,Carrot Beans Palya,Dry Veg,Veg,718,729,kg,33.33,23.94,9.38,28.2,Plate leftover,797.71
+2026-11-17,3,Tuesday,Weekday,Lunch,Curd,Dairy,Veg,718,729,kg,47.14,39.32,7.82,16.6,Overproduction,469.21
+2026-11-17,3,Tuesday,Weekday,Lunch,Papad,Side,Veg,718,729,kg,7.82,6.59,1.23,15.7,Overproduction,122.96
+2026-11-17,3,Tuesday,Weekday,Lunch,Salad,Side,Veg,718,729,kg,14.21,10.36,3.84,27.1,Low demand / disliked,384.37
+2026-11-17,3,Tuesday,Weekday,Lunch,Buttermilk,Beverage,Veg,718,729,L,74.23,56.45,17.77,23.9,Spoilage / leftover,622.06
+2026-11-17,3,Tuesday,Weekday,Snack,Vada Pav,Snack,Veg,393,407,kg,13.99,12.33,1.66,11.9,Plate leftover,216.15
+2026-11-17,3,Tuesday,Weekday,Snack,Biscuits,Snack,Veg,393,407,kg,3.96,3.08,0.88,22.3,Low demand / disliked,114.73
+2026-11-17,3,Tuesday,Weekday,Snack,Tea,Beverage,Veg,393,407,L,51.82,48.56,3.26,6.3,Plate leftover,114.08
+2026-11-17,3,Tuesday,Weekday,Snack,Coffee,Beverage,Veg,393,407,L,33.1,27.64,5.46,16.5,Plate leftover,191.27
+2026-11-17,3,Tuesday,Weekday,Dinner,Chapati,Bread,Veg,636,661,kg,60.38,49.09,11.29,18.7,Overproduction,790.4
+2026-11-17,3,Tuesday,Weekday,Dinner,Rice,Staple,Veg,636,661,kg,158.34,138.32,20.02,12.6,Plate leftover,900.9
+2026-11-17,3,Tuesday,Weekday,Dinner,Mixed Dal,Gravy,Veg,636,661,kg,58.7,50.16,8.54,14.5,Plate leftover,469.53
+2026-11-17,3,Tuesday,Weekday,Dinner,Mixed Veg Curry,Curry,Veg,636,661,kg,46.13,38.54,7.59,16.4,Plate leftover,682.95
+2026-11-17,3,Tuesday,Weekday,Dinner,Capsicum Fry,Dry Veg,Veg,636,661,kg,30.0,20.37,9.62,32.1,Overproduction,817.8
+2026-11-17,3,Tuesday,Weekday,Dinner,Jeera Rice,Rice Dish,Veg,636,661,kg,68.28,51.99,16.29,23.9,Plate leftover,1222.03
+2026-11-17,3,Tuesday,Weekday,Dinner,Egg Curry,Curry,Non-Veg,636,661,kg,38.18,31.46,6.72,17.6,Plate leftover,968.1
+2026-11-17,3,Tuesday,Weekday,Dinner,Curd,Dairy,Veg,636,661,kg,38.96,34.53,4.43,11.4,Plate leftover,265.91
+2026-11-17,3,Tuesday,Weekday,Dinner,Banana,Fruit,Veg,636,661,kg,22.06,17.28,4.78,21.6,Plate leftover,286.54
+2026-11-18,3,Wednesday,Weekday,Breakfast,Upma,Tiffin,Veg,494,484,kg,42.48,33.38,9.11,21.4,Low demand / disliked,546.31
+2026-11-18,3,Wednesday,Weekday,Breakfast,Vada,Tiffin,Veg,494,484,kg,20.59,14.35,6.24,30.3,Plate leftover,374.12
+2026-11-18,3,Wednesday,Weekday,Breakfast,Aloo Paratha,Tiffin,Veg,494,484,kg,26.08,22.59,3.5,13.4,Overproduction,209.87
+2026-11-18,3,Wednesday,Weekday,Breakfast,Sambar,Gravy,Veg,494,484,kg,63.0,55.98,7.02,11.1,Plate leftover,386.13
+2026-11-18,3,Wednesday,Weekday,Breakfast,Coconut Chutney,Side,Veg,494,484,kg,14.69,13.45,1.24,8.5,Plate leftover,124.47
+2026-11-18,3,Wednesday,Weekday,Breakfast,Tea,Beverage,Veg,494,484,L,70.53,54.87,15.66,22.2,Overproduction,548.21
+2026-11-18,3,Wednesday,Weekday,Breakfast,Coffee,Beverage,Veg,494,484,L,44.83,30.71,14.12,31.5,Overproduction,494.14
+2026-11-18,3,Wednesday,Weekday,Breakfast,Bread Jam,Bread,Veg,494,484,kg,8.8,6.5,2.3,26.2,Overproduction,161.28
+2026-11-18,3,Wednesday,Weekday,Lunch,Rice,Staple,Veg,713,772,kg,170.04,147.4,22.63,13.3,Plate leftover,1018.55
+2026-11-18,3,Wednesday,Weekday,Lunch,Chapati,Bread,Veg,713,772,kg,65.48,55.13,10.35,15.8,Overproduction,724.37
+2026-11-18,3,Wednesday,Weekday,Lunch,Sambar,Gravy,Veg,713,772,kg,96.69,76.45,20.24,20.9,Overproduction,1113.1
+2026-11-18,3,Wednesday,Weekday,Lunch,Rasam,Gravy,Veg,713,772,kg,54.85,43.0,11.85,21.6,Plate leftover,651.6
+2026-11-18,3,Wednesday,Weekday,Lunch,Aloo Matar,Curry,Veg,713,772,kg,42.21,40.51,1.7,4.0,Overproduction,153.05
+2026-11-18,3,Wednesday,Weekday,Lunch,Aloo Fry,Dry Veg,Veg,713,772,kg,29.73,29.13,0.59,2.0,Minimal / sold out,50.4
+2026-11-18,3,Wednesday,Weekday,Lunch,Veg Biryani,Rice Dish,Veg,713,772,kg,124.11,120.83,3.28,2.6,Plate leftover,245.73
+2026-11-18,3,Wednesday,Weekday,Lunch,Chicken Curry,Curry,Non-Veg,713,772,kg,63.4,62.26,1.14,1.8,Minimal / sold out,164.44
+2026-11-18,3,Wednesday,Weekday,Lunch,Curd,Dairy,Veg,713,772,kg,45.12,41.28,3.85,8.5,Plate leftover,230.95
+2026-11-18,3,Wednesday,Weekday,Lunch,Papad,Side,Veg,713,772,kg,7.11,6.53,0.59,8.2,Plate leftover,58.57
+2026-11-18,3,Wednesday,Weekday,Lunch,Salad,Side,Veg,713,772,kg,14.26,10.22,4.04,28.3,Low demand / disliked,403.91
+2026-11-18,3,Wednesday,Weekday,Lunch,Buttermilk,Beverage,Veg,713,772,L,72.4,66.22,6.18,8.5,Plate leftover,216.26
+2026-11-18,3,Wednesday,Weekday,Snack,Onion Bajji,Snack,Veg,395,381,kg,10.59,8.9,1.69,16.0,Plate leftover,220.04
+2026-11-18,3,Wednesday,Weekday,Snack,Bonda,Snack,Veg,395,381,kg,10.46,7.66,2.8,26.7,Overproduction,363.83
+2026-11-18,3,Wednesday,Weekday,Snack,Tea,Beverage,Veg,395,381,L,56.5,46.87,9.64,17.1,Overproduction,337.34
+2026-11-18,3,Wednesday,Weekday,Snack,Coffee,Beverage,Veg,395,381,L,35.66,28.34,7.32,20.5,Overproduction,256.31
+2026-11-18,3,Wednesday,Weekday,Dinner,Chapati,Bread,Veg,655,655,kg,59.79,46.74,13.04,21.8,Overproduction,913.12
+2026-11-18,3,Wednesday,Weekday,Dinner,Rice,Staple,Veg,655,655,kg,163.66,131.75,31.91,19.5,Plate leftover,1436.1
+2026-11-18,3,Wednesday,Weekday,Dinner,Moong Dal,Gravy,Veg,655,655,kg,64.75,45.07,19.69,30.4,Low demand / disliked,1082.7
+2026-11-18,3,Wednesday,Weekday,Dinner,Veg Kurma,Curry,Veg,655,655,kg,47.22,34.86,12.36,26.2,Overproduction,1112.72
+2026-11-18,3,Wednesday,Weekday,Dinner,Carrot Beans Palya,Dry Veg,Veg,655,655,kg,27.45,19.98,7.47,27.2,Low demand / disliked,634.87
+2026-11-18,3,Wednesday,Weekday,Dinner,Veg Pulao,Rice Dish,Veg,655,655,kg,73.34,66.04,7.31,10.0,Plate leftover,548.04
+2026-11-18,3,Wednesday,Weekday,Dinner,Curd,Dairy,Veg,655,655,kg,38.79,32.14,6.65,17.1,Spoilage / leftover,398.91
+2026-11-19,3,Thursday,Weekday,Breakfast,Dosa,Tiffin,Veg,510,530,kg,31.53,29.44,2.09,6.6,Plate leftover,125.39
+2026-11-19,3,Thursday,Weekday,Breakfast,Bisibele Bath,Rice Dish,Veg,510,530,kg,48.13,45.59,2.54,5.3,Plate leftover,190.27
+2026-11-19,3,Thursday,Weekday,Breakfast,Kesari Bath,Sweet,Veg,510,530,kg,16.3,13.61,2.68,16.5,Plate leftover,429.54
+2026-11-19,3,Thursday,Weekday,Breakfast,Omelette,Protein,Non-Veg,510,530,kg,16.59,13.16,3.43,20.7,Overproduction,822.94
+2026-11-19,3,Thursday,Weekday,Breakfast,Sambar,Gravy,Veg,510,530,kg,67.22,53.9,13.32,19.8,Overproduction,732.39
+2026-11-19,3,Thursday,Weekday,Breakfast,Coconut Chutney,Side,Veg,510,530,kg,14.89,13.85,1.04,7.0,Plate leftover,103.68
+2026-11-19,3,Thursday,Weekday,Breakfast,Tea,Beverage,Veg,510,530,L,65.73,59.53,6.2,9.4,Plate leftover,217.09
+2026-11-19,3,Thursday,Weekday,Breakfast,Coffee,Beverage,Veg,510,530,L,45.19,40.85,4.34,9.6,Overproduction,152.0
+2026-11-19,3,Thursday,Weekday,Breakfast,Bread Jam,Bread,Veg,510,530,kg,8.38,6.48,1.9,22.7,Low demand / disliked,133.21
+2026-11-19,3,Thursday,Weekday,Lunch,Rice,Staple,Veg,723,661,kg,173.16,156.0,17.16,9.9,Plate leftover,772.11
+2026-11-19,3,Thursday,Weekday,Lunch,Chapati,Bread,Veg,723,661,kg,64.24,52.21,12.03,18.7,Plate leftover,841.88
+2026-11-19,3,Thursday,Weekday,Lunch,Mixed Dal,Gravy,Veg,723,661,kg,64.46,49.89,14.57,22.6,Plate leftover,801.49
+2026-11-19,3,Thursday,Weekday,Lunch,Aloo Gobi,Curry,Veg,723,661,kg,47.62,35.53,12.09,25.4,Overproduction,1087.95
+2026-11-19,3,Thursday,Weekday,Lunch,Capsicum Fry,Dry Veg,Veg,723,661,kg,34.37,22.46,11.91,34.7,Low demand / disliked,1012.47
+2026-11-19,3,Thursday,Weekday,Lunch,Gulab Jamun,Sweet,Veg,723,661,kg,37.09,36.28,0.81,2.2,Minimal / sold out,130.08
+2026-11-19,3,Thursday,Weekday,Lunch,Curd,Dairy,Veg,723,661,kg,42.23,31.94,10.28,24.4,Spoilage / leftover,617.07
+2026-11-19,3,Thursday,Weekday,Lunch,Papad,Side,Veg,723,661,kg,6.88,6.07,0.81,11.7,Plate leftover,80.53
+2026-11-19,3,Thursday,Weekday,Lunch,Salad,Side,Veg,723,661,kg,13.63,8.77,4.86,35.7,Low demand / disliked,486.44
+2026-11-19,3,Thursday,Weekday,Lunch,Buttermilk,Beverage,Veg,723,661,L,78.98,58.11,20.86,26.4,Overproduction,730.22
+2026-11-19,3,Thursday,Weekday,Snack,Veg Maggi,Snack,Veg,406,377,kg,30.2,24.72,5.48,18.1,Overproduction,711.88
+2026-11-19,3,Thursday,Weekday,Snack,Sprouts Chaat,Snack,Veg,406,377,kg,9.02,6.41,2.61,28.9,Plate leftover,339.06
+2026-11-19,3,Thursday,Weekday,Snack,Tea,Beverage,Veg,406,377,L,53.86,44.63,9.23,17.1,Plate leftover,323.01
+2026-11-19,3,Thursday,Weekday,Snack,Coffee,Beverage,Veg,406,377,L,35.62,24.71,10.91,30.6,Plate leftover,381.87
+2026-11-19,3,Thursday,Weekday,Dinner,Chapati,Bread,Veg,650,587,kg,60.23,45.69,14.54,24.1,Overproduction,1017.65
+2026-11-19,3,Thursday,Weekday,Dinner,Rice,Staple,Veg,650,587,kg,162.31,123.76,38.55,23.8,Plate leftover,1734.86
+2026-11-19,3,Thursday,Weekday,Dinner,Sambar,Gravy,Veg,650,587,kg,88.99,58.62,30.37,34.1,Overproduction,1670.53
+2026-11-19,3,Thursday,Weekday,Dinner,Chana Masala,Curry,Veg,650,587,kg,46.87,37.47,9.39,20.0,Overproduction,845.55
+2026-11-19,3,Thursday,Weekday,Dinner,Cabbage Poriyal,Dry Veg,Veg,650,587,kg,27.87,19.2,8.67,31.1,Plate leftover,736.79
+2026-11-19,3,Thursday,Weekday,Dinner,Veg Fried Rice,Rice Dish,Veg,650,587,kg,87.33,80.84,6.49,7.4,Plate leftover,486.71
+2026-11-19,3,Thursday,Weekday,Dinner,Curd,Dairy,Veg,650,587,kg,41.95,27.99,13.96,33.3,Overproduction,837.52
+2026-11-19,3,Thursday,Weekday,Dinner,Milk,Dairy,Veg,650,587,L,42.99,32.84,10.15,23.6,Low demand / disliked,609.12
+2026-11-20,3,Friday,Weekday,Breakfast,Idli,Tiffin,Veg,487,465,kg,45.66,37.81,7.86,17.2,Plate leftover,471.33
+2026-11-20,3,Friday,Weekday,Breakfast,Sprouts,Protein,Veg,487,465,kg,6.87,4.19,2.69,39.1,Low demand / disliked,402.76
+2026-11-20,3,Friday,Weekday,Breakfast,Chapati Kurma,Tiffin,Veg,487,465,kg,34.62,24.94,9.68,27.9,Overproduction,580.52
+2026-11-20,3,Friday,Weekday,Breakfast,Sambar,Gravy,Veg,487,465,kg,59.15,48.15,11.0,18.6,Plate leftover,604.83
+2026-11-20,3,Friday,Weekday,Breakfast,Coconut Chutney,Side,Veg,487,465,kg,13.93,13.5,0.43,3.1,Plate leftover,42.63
+2026-11-20,3,Friday,Weekday,Breakfast,Tea,Beverage,Veg,487,465,L,69.01,52.75,16.26,23.6,Overproduction,569.16
+2026-11-20,3,Friday,Weekday,Breakfast,Coffee,Beverage,Veg,487,465,L,42.04,30.13,11.91,28.3,Plate leftover,416.95
+2026-11-20,3,Friday,Weekday,Breakfast,Bread Jam,Bread,Veg,487,465,kg,8.02,6.24,1.79,22.3,Plate leftover,125.23
+2026-11-20,3,Friday,Weekday,Lunch,Rice,Staple,Veg,716,663,kg,175.34,139.77,35.57,20.3,Plate leftover,1600.81
+2026-11-20,3,Friday,Weekday,Lunch,Chapati,Bread,Veg,716,663,kg,67.73,50.48,17.26,25.5,Overproduction,1207.94
+2026-11-20,3,Friday,Weekday,Lunch,Dal Fry,Gravy,Veg,716,663,kg,82.72,65.68,17.03,20.6,Overproduction,936.74
+2026-11-20,3,Friday,Weekday,Lunch,Rasam,Gravy,Veg,716,663,kg,50.76,38.79,11.97,23.6,Plate leftover,658.33
+2026-11-20,3,Friday,Weekday,Lunch,Rajma Masala,Curry,Veg,716,663,kg,46.45,35.46,11.0,23.7,Overproduction,989.64
+2026-11-20,3,Friday,Weekday,Lunch,Bhindi Fry,Dry Veg,Veg,716,663,kg,30.02,26.45,3.57,11.9,Plate leftover,303.83
+2026-11-20,3,Friday,Weekday,Lunch,Puliyogare,Rice Dish,Veg,716,663,kg,75.64,55.45,20.19,26.7,Plate leftover,1514.11
+2026-11-20,3,Friday,Weekday,Lunch,Fish Fry,Protein,Non-Veg,716,663,kg,30.88,26.78,4.1,13.3,Plate leftover,983.07
+2026-11-20,3,Friday,Weekday,Lunch,Curd,Dairy,Veg,716,663,kg,41.97,37.03,4.94,11.8,Spoilage / leftover,296.59
+2026-11-20,3,Friday,Weekday,Lunch,Papad,Side,Veg,716,663,kg,7.31,5.41,1.9,26.0,Plate leftover,189.75
+2026-11-20,3,Friday,Weekday,Lunch,Salad,Side,Veg,716,663,kg,14.74,9.75,4.99,33.9,Low demand / disliked,498.99
+2026-11-20,3,Friday,Weekday,Lunch,Buttermilk,Beverage,Veg,716,663,L,76.01,59.84,16.16,21.3,Overproduction,565.74
+2026-11-20,3,Friday,Weekday,Snack,Pani Puri,Snack,Veg,390,382,kg,13.39,12.32,1.07,8.0,Plate leftover,139.43
+2026-11-20,3,Friday,Weekday,Snack,Murukku,Snack,Veg,390,382,kg,2.51,1.84,0.67,26.5,Low demand / disliked,86.65
+2026-11-20,3,Friday,Weekday,Snack,Tea,Beverage,Veg,390,382,L,48.97,43.97,5.0,10.2,Plate leftover,175.0
+2026-11-20,3,Friday,Weekday,Snack,Coffee,Beverage,Veg,390,382,L,33.06,27.27,5.79,17.5,Plate leftover,202.62
+2026-11-20,3,Friday,Weekday,Dinner,Chapati,Bread,Veg,674,641,kg,56.82,47.12,9.7,17.1,Plate leftover,678.71
+2026-11-20,3,Friday,Weekday,Dinner,Rice,Staple,Veg,674,641,kg,166.65,139.48,27.17,16.3,Plate leftover,1222.65
+2026-11-20,3,Friday,Weekday,Dinner,Mixed Dal,Gravy,Veg,674,641,kg,62.05,45.81,16.23,26.2,Plate leftover,892.92
+2026-11-20,3,Friday,Weekday,Dinner,Mushroom Masala,Curry,Veg,674,641,kg,25.41,18.36,7.05,27.8,Plate leftover,634.7
+2026-11-20,3,Friday,Weekday,Dinner,Capsicum Fry,Dry Veg,Veg,674,641,kg,28.54,19.48,9.06,31.7,Low demand / disliked,769.9
+2026-11-20,3,Friday,Weekday,Dinner,Parotta,Bread,Veg,674,641,kg,40.18,36.98,3.2,8.0,Plate leftover,223.82
+2026-11-20,3,Friday,Weekday,Dinner,Curd,Dairy,Veg,674,641,kg,44.98,29.69,15.3,34.0,Overproduction,917.72
+2026-11-20,3,Friday,Weekday,Dinner,Banana,Fruit,Veg,674,641,kg,24.64,16.41,8.23,33.4,Overproduction,493.56
+2026-11-21,3,Saturday,Weekend,Breakfast,Upma,Tiffin,Veg,461,446,kg,42.26,30.77,11.48,27.2,Low demand / disliked,689.08
+2026-11-21,3,Saturday,Weekend,Breakfast,Set Dosa,Tiffin,Veg,461,446,kg,21.71,17.8,3.91,18.0,Plate leftover,234.67
+2026-11-21,3,Saturday,Weekend,Breakfast,Boiled Eggs,Protein,Non-Veg,461,446,kg,15.5,12.92,2.58,16.6,Plate leftover,618.11
+2026-11-21,3,Saturday,Weekend,Breakfast,Sambar,Gravy,Veg,461,446,kg,62.24,42.29,19.95,32.1,Overproduction,1097.39
+2026-11-21,3,Saturday,Weekend,Breakfast,Coconut Chutney,Side,Veg,461,446,kg,14.05,11.34,2.71,19.3,Plate leftover,270.56
+2026-11-21,3,Saturday,Weekend,Breakfast,Tea,Beverage,Veg,461,446,L,66.76,52.7,14.07,21.1,Overproduction,492.31
+2026-11-21,3,Saturday,Weekend,Breakfast,Coffee,Beverage,Veg,461,446,L,37.46,31.05,6.41,17.1,Plate leftover,224.25
+2026-11-21,3,Saturday,Weekend,Breakfast,Bread Jam,Bread,Veg,461,446,kg,8.15,5.29,2.87,35.2,Overproduction,200.65
+2026-11-21,3,Saturday,Weekend,Lunch,Rice,Staple,Veg,662,551,kg,162.66,106.29,56.37,34.7,Low attendance,2536.83
+2026-11-21,3,Saturday,Weekend,Lunch,Chapati,Bread,Veg,662,551,kg,62.85,42.23,20.62,32.8,Low attendance,1443.61
+2026-11-21,3,Saturday,Weekend,Lunch,Sambar,Gravy,Veg,662,551,kg,82.53,54.92,27.61,33.5,Low attendance,1518.78
+2026-11-21,3,Saturday,Weekend,Lunch,Rasam,Gravy,Veg,662,551,kg,47.39,31.38,16.0,33.8,Low attendance,880.15
+2026-11-21,3,Saturday,Weekend,Lunch,Kadai Veg,Curry,Veg,662,551,kg,36.79,23.08,13.71,37.3,Low attendance,1233.79
+2026-11-21,3,Saturday,Weekend,Lunch,Beetroot Palya,Dry Veg,Veg,662,551,kg,29.89,16.71,13.18,44.1,Low attendance,1120.31
+2026-11-21,3,Saturday,Weekend,Lunch,Curd,Dairy,Veg,662,551,kg,39.1,27.44,11.66,29.8,Low attendance,699.44
+2026-11-21,3,Saturday,Weekend,Lunch,Papad,Side,Veg,662,551,kg,6.45,5.03,1.42,22.0,Low attendance,141.61
+2026-11-21,3,Saturday,Weekend,Lunch,Salad,Side,Veg,662,551,kg,13.78,6.65,7.12,51.7,Low attendance,712.14
+2026-11-21,3,Saturday,Weekend,Lunch,Buttermilk,Beverage,Veg,662,551,L,65.24,45.61,19.63,30.1,Low attendance,687.02
+2026-11-21,3,Saturday,Weekend,Snack,French Fries,Snack,Veg,362,361,kg,15.47,12.28,3.19,20.6,Overproduction,414.86
+2026-11-21,3,Saturday,Weekend,Snack,Veg Puff,Snack,Veg,362,361,kg,9.87,8.66,1.21,12.3,Plate leftover,157.76
+2026-11-21,3,Saturday,Weekend,Snack,Corn Chaat,Snack,Veg,362,361,kg,7.54,6.45,1.09,14.5,Low demand / disliked,141.68
+2026-11-21,3,Saturday,Weekend,Snack,Egg Puff,Snack,Non-Veg,362,361,kg,7.21,5.65,1.56,21.7,Plate leftover,325.31
+2026-11-21,3,Saturday,Weekend,Snack,Tea,Beverage,Veg,362,361,L,49.12,36.59,12.53,25.5,Plate leftover,438.51
+2026-11-21,3,Saturday,Weekend,Snack,Coffee,Beverage,Veg,362,361,L,31.93,24.91,7.02,22.0,Overproduction,245.85
+2026-11-21,3,Saturday,Weekend,Dinner,Chapati,Bread,Veg,599,590,kg,54.8,42.42,12.38,22.6,Overproduction,866.78
+2026-11-21,3,Saturday,Weekend,Dinner,Rice,Staple,Veg,599,590,kg,151.81,111.23,40.58,26.7,Plate leftover,1826.14
+2026-11-21,3,Saturday,Weekend,Dinner,Moong Dal,Gravy,Veg,599,590,kg,58.19,39.95,18.24,31.4,Low demand / disliked,1003.34
+2026-11-21,3,Saturday,Weekend,Dinner,Kadai Veg,Curry,Veg,599,590,kg,32.56,28.35,4.21,12.9,Plate leftover,379.14
+2026-11-21,3,Saturday,Weekend,Dinner,Beetroot Palya,Dry Veg,Veg,599,590,kg,25.4,16.98,8.42,33.1,Plate leftover,715.36
+2026-11-21,3,Saturday,Weekend,Dinner,Tomato Rice,Rice Dish,Veg,599,590,kg,71.31,46.21,25.1,35.2,Overproduction,1882.64
+2026-11-21,3,Saturday,Weekend,Dinner,Chicken Gravy,Curry,Non-Veg,599,590,kg,47.2,46.69,0.51,1.1,Minimal / sold out,73.25
+2026-11-21,3,Saturday,Weekend,Dinner,Curd,Dairy,Veg,599,590,kg,36.89,29.96,6.93,18.8,Plate leftover,415.96
+2026-11-22,3,Sunday,Weekend,Breakfast,Poori,Tiffin,Veg,438,266,kg,23.8,11.77,12.03,50.6,Low attendance,722.03
+2026-11-22,3,Sunday,Weekend,Breakfast,Kesari Bath,Sweet,Veg,438,266,kg,15.13,7.79,7.34,48.5,Low attendance,1174.13
+2026-11-22,3,Sunday,Weekend,Breakfast,Potato Bhaji,Side,Veg,438,266,kg,21.17,10.04,11.13,52.6,Low attendance,1112.94
+2026-11-22,3,Sunday,Weekend,Breakfast,Tea,Beverage,Veg,438,266,L,63.34,29.92,33.42,52.8,Low attendance,1169.53
+2026-11-22,3,Sunday,Weekend,Breakfast,Coffee,Beverage,Veg,438,266,L,39.38,17.11,22.28,56.6,Low attendance,779.79
+2026-11-22,3,Sunday,Weekend,Breakfast,Bread Jam,Bread,Veg,438,266,kg,7.59,2.97,4.62,60.9,Low attendance,323.49
+2026-11-22,3,Sunday,Weekend,Lunch,Rice,Staple,Veg,605,518,kg,149.18,120.52,28.67,19.2,Low attendance,1289.95
+2026-11-22,3,Sunday,Weekend,Lunch,Chapati,Bread,Veg,605,518,kg,49.33,39.2,10.13,20.5,Low attendance,709.28
+2026-11-22,3,Sunday,Weekend,Lunch,Mixed Dal,Gravy,Veg,605,518,kg,59.02,40.07,18.94,32.1,Low attendance,1041.9
+2026-11-22,3,Sunday,Weekend,Lunch,Aloo Matar,Curry,Veg,605,518,kg,36.37,23.2,13.17,36.2,Low attendance,1185.5
+2026-11-22,3,Sunday,Weekend,Lunch,Cabbage Poriyal,Dry Veg,Veg,605,518,kg,29.04,18.61,10.43,35.9,Low attendance,886.5
+2026-11-22,3,Sunday,Weekend,Lunch,Chicken Biryani,Rice Dish,Non-Veg,605,518,kg,95.27,90.57,4.7,4.9,Low attendance,563.72
+2026-11-22,3,Sunday,Weekend,Lunch,Gulab Jamun,Sweet,Veg,605,518,kg,30.72,26.3,4.42,14.4,Low attendance,707.29
+2026-11-22,3,Sunday,Weekend,Lunch,Curd,Dairy,Veg,605,518,kg,40.22,26.7,13.52,33.6,Low attendance,811.35
+2026-11-22,3,Sunday,Weekend,Lunch,Papad,Side,Veg,605,518,kg,5.87,4.04,1.83,31.1,Low attendance,182.96
+2026-11-22,3,Sunday,Weekend,Lunch,Salad,Side,Veg,605,518,kg,11.1,6.76,4.34,39.1,Low attendance,433.84
+2026-11-22,3,Sunday,Weekend,Lunch,Buttermilk,Beverage,Veg,605,518,L,65.37,48.98,16.39,25.1,Low attendance,573.68
+2026-11-22,3,Sunday,Weekend,Snack,Pakoda,Snack,Veg,356,276,kg,8.95,6.83,2.13,23.7,Low attendance,276.36
+2026-11-22,3,Sunday,Weekend,Snack,Veg Cutlet,Snack,Veg,356,276,kg,8.14,4.87,3.28,40.2,Low attendance,425.96
+2026-11-22,3,Sunday,Weekend,Snack,Bonda,Snack,Veg,356,276,kg,8.9,5.87,3.03,34.0,Low attendance,393.91
+2026-11-22,3,Sunday,Weekend,Snack,Tea,Beverage,Veg,356,276,L,47.42,29.12,18.31,38.6,Low attendance,640.73
+2026-11-22,3,Sunday,Weekend,Snack,Coffee,Beverage,Veg,356,276,L,28.32,19.37,8.95,31.6,Low attendance,313.36
+2026-11-22,3,Sunday,Weekend,Dinner,Chapati,Bread,Veg,575,494,kg,52.52,35.18,17.34,33.0,Low attendance,1214.05
+2026-11-22,3,Sunday,Weekend,Dinner,Rice,Staple,Veg,575,494,kg,147.89,111.7,36.2,24.5,Low attendance,1628.85
+2026-11-22,3,Sunday,Weekend,Dinner,Dal Tadka,Gravy,Veg,575,494,kg,65.82,49.33,16.49,25.1,Low attendance,907.02
+2026-11-22,3,Sunday,Weekend,Dinner,Rajma Masala,Curry,Veg,575,494,kg,33.76,23.41,10.34,30.6,Low attendance,930.87
+2026-11-22,3,Sunday,Weekend,Dinner,Gobi Fry,Dry Veg,Veg,575,494,kg,27.99,19.0,8.98,32.1,Low attendance,763.47
+2026-11-22,3,Sunday,Weekend,Dinner,Ragi Mudde,Staple,Veg,575,494,kg,23.42,12.95,10.48,44.7,Low attendance,471.45
+2026-11-22,3,Sunday,Weekend,Dinner,Curd,Dairy,Veg,575,494,kg,38.09,25.68,12.41,32.6,Low attendance,744.35
+2026-11-22,3,Sunday,Weekend,Dinner,Milk,Dairy,Veg,575,494,L,36.15,22.92,13.23,36.6,Low attendance,794.07
+2026-11-23,4,Monday,Weekday,Breakfast,Rava Idli,Tiffin,Veg,510,444,kg,27.92,20.08,7.85,28.1,Low attendance,470.74
+2026-11-23,4,Monday,Weekday,Breakfast,Chapati Kurma,Tiffin,Veg,510,444,kg,36.87,24.81,12.06,32.7,Low attendance,723.32
+2026-11-23,4,Monday,Weekday,Breakfast,Dosa,Tiffin,Veg,510,444,kg,31.19,22.14,9.04,29.0,Low attendance,542.68
+2026-11-23,4,Monday,Weekday,Breakfast,Sambar,Gravy,Veg,510,444,kg,63.31,44.36,18.94,29.9,Low attendance,1041.86
+2026-11-23,4,Monday,Weekday,Breakfast,Coconut Chutney,Side,Veg,510,444,kg,15.83,12.0,3.83,24.2,Low attendance,382.73
+2026-11-23,4,Monday,Weekday,Breakfast,Tea,Beverage,Veg,510,444,L,68.65,54.0,14.65,21.3,Low attendance,512.63
+2026-11-23,4,Monday,Weekday,Breakfast,Coffee,Beverage,Veg,510,444,L,43.27,30.11,13.15,30.4,Low attendance,460.37
+2026-11-23,4,Monday,Weekday,Breakfast,Bread Jam,Bread,Veg,510,444,kg,8.91,4.9,4.01,45.0,Low attendance,280.37
+2026-11-23,4,Monday,Weekday,Lunch,Rice,Staple,Veg,688,650,kg,161.87,145.99,15.89,9.8,Plate leftover,714.83
+2026-11-23,4,Monday,Weekday,Lunch,Chapati,Bread,Veg,688,650,kg,59.97,52.06,7.91,13.2,Plate leftover,553.53
+2026-11-23,4,Monday,Weekday,Lunch,Dal Fry,Gravy,Veg,688,650,kg,75.79,62.31,13.48,17.8,Plate leftover,741.45
+2026-11-23,4,Monday,Weekday,Lunch,Rasam,Gravy,Veg,688,650,kg,54.51,37.92,16.59,30.4,Overproduction,912.59
+2026-11-23,4,Monday,Weekday,Lunch,Palak Paneer,Curry,Veg,688,650,kg,32.98,25.61,7.37,22.3,Overproduction,663.34
+2026-11-23,4,Monday,Weekday,Lunch,Aloo Fry,Dry Veg,Veg,688,650,kg,32.75,29.68,3.06,9.4,Overproduction,260.4
+2026-11-23,4,Monday,Weekday,Lunch,Tomato Rice,Rice Dish,Veg,688,650,kg,80.08,57.39,22.7,28.3,Plate leftover,1702.43
+2026-11-23,4,Monday,Weekday,Lunch,Curd,Dairy,Veg,688,650,kg,40.73,36.11,4.61,11.3,Plate leftover,276.77
+2026-11-23,4,Monday,Weekday,Lunch,Papad,Side,Veg,688,650,kg,6.55,5.71,0.84,12.8,Plate leftover,83.92
+2026-11-23,4,Monday,Weekday,Lunch,Salad,Side,Veg,688,650,kg,12.95,8.61,4.34,33.5,Low demand / disliked,434.25
+2026-11-23,4,Monday,Weekday,Lunch,Buttermilk,Beverage,Veg,688,650,L,75.37,57.42,17.95,23.8,Overproduction,628.17
+2026-11-23,4,Monday,Weekday,Snack,Murukku,Snack,Veg,410,356,kg,2.73,1.89,0.84,30.7,Low attendance,108.83
+2026-11-23,4,Monday,Weekday,Snack,Pani Puri,Snack,Veg,410,356,kg,14.65,11.73,2.91,19.9,Low attendance,378.5
+2026-11-23,4,Monday,Weekday,Snack,Tea,Beverage,Veg,410,356,L,59.29,42.06,17.23,29.1,Low attendance,602.95
+2026-11-23,4,Monday,Weekday,Snack,Coffee,Beverage,Veg,410,356,L,35.89,24.92,10.97,30.6,Low attendance,384.0
+2026-11-23,4,Monday,Weekday,Dinner,Chapati,Bread,Veg,668,648,kg,61.2,42.16,19.04,31.1,Overproduction,1332.84
+2026-11-23,4,Monday,Weekday,Dinner,Rice,Staple,Veg,668,648,kg,166.16,130.49,35.67,21.5,Plate leftover,1605.31
+2026-11-23,4,Monday,Weekday,Dinner,Dal Fry,Gravy,Veg,668,648,kg,78.19,55.85,22.34,28.6,Overproduction,1228.97
+2026-11-23,4,Monday,Weekday,Dinner,Paneer Butter Masala,Curry,Veg,668,648,kg,34.36,29.81,4.56,13.3,Plate leftover,410.25
+2026-11-23,4,Monday,Weekday,Dinner,Capsicum Fry,Dry Veg,Veg,668,648,kg,28.27,21.56,6.71,23.7,Low demand / disliked,570.14
+2026-11-23,4,Monday,Weekday,Dinner,Veg Pulao,Rice Dish,Veg,668,648,kg,80.26,61.72,18.54,23.1,Overproduction,1390.19
+2026-11-23,4,Monday,Weekday,Dinner,Curd,Dairy,Veg,668,648,kg,39.32,36.92,2.41,6.1,Plate leftover,144.4
+2026-11-23,4,Monday,Weekday,Dinner,Milk,Dairy,Veg,668,648,L,47.11,30.21,16.9,35.9,Low demand / disliked,1014.07
+2026-11-24,4,Tuesday,Weekday,Breakfast,Sprouts,Protein,Veg,486,467,kg,6.23,4.05,2.19,35.1,Low demand / disliked,327.86
+2026-11-24,4,Tuesday,Weekday,Breakfast,Uttapam,Tiffin,Veg,486,467,kg,23.65,20.71,2.94,12.4,Plate leftover,176.49
+2026-11-24,4,Tuesday,Weekday,Breakfast,Poha,Tiffin,Veg,486,467,kg,28.02,18.46,9.56,34.1,Plate leftover,573.64
+2026-11-24,4,Tuesday,Weekday,Breakfast,Boiled Eggs,Protein,Non-Veg,486,467,kg,15.8,13.52,2.28,14.4,Plate leftover,548.02
+2026-11-24,4,Tuesday,Weekday,Breakfast,Sambar,Gravy,Veg,486,467,kg,64.16,50.08,14.08,21.9,Overproduction,774.28
+2026-11-24,4,Tuesday,Weekday,Breakfast,Coconut Chutney,Side,Veg,486,467,kg,16.1,12.18,3.92,24.4,Overproduction,392.18
+2026-11-24,4,Tuesday,Weekday,Breakfast,Tea,Beverage,Veg,486,467,L,69.55,48.91,20.65,29.7,Overproduction,722.59
+2026-11-24,4,Tuesday,Weekday,Breakfast,Coffee,Beverage,Veg,486,467,L,43.54,32.99,10.55,24.2,Overproduction,369.36
+2026-11-24,4,Tuesday,Weekday,Breakfast,Bread Jam,Bread,Veg,486,467,kg,8.73,5.25,3.48,39.8,Low demand / disliked,243.39
+2026-11-24,4,Tuesday,Weekday,Lunch,Rice,Staple,Veg,704,726,kg,180.47,142.46,38.01,21.1,Plate leftover,1710.23
+2026-11-24,4,Tuesday,Weekday,Lunch,Chapati,Bread,Veg,704,726,kg,64.09,57.1,6.99,10.9,Plate leftover,489.26
+2026-11-24,4,Tuesday,Weekday,Lunch,Moong Dal,Gravy,Veg,704,726,kg,61.51,51.41,10.09,16.4,Low demand / disliked,555.21
+2026-11-24,4,Tuesday,Weekday,Lunch,Aloo Gobi,Curry,Veg,704,726,kg,41.56,35.03,6.52,15.7,Plate leftover,587.02
+2026-11-24,4,Tuesday,Weekday,Lunch,Beans Poriyal,Dry Veg,Veg,704,726,kg,29.87,26.35,3.52,11.8,Low demand / disliked,298.92
+2026-11-24,4,Tuesday,Weekday,Lunch,Curd,Dairy,Veg,704,726,kg,42.71,38.98,3.73,8.7,Plate leftover,223.63
+2026-11-24,4,Tuesday,Weekday,Lunch,Papad,Side,Veg,704,726,kg,7.31,6.26,1.05,14.3,Plate leftover,104.78
+2026-11-24,4,Tuesday,Weekday,Lunch,Salad,Side,Veg,704,726,kg,13.97,9.12,4.85,34.7,Low demand / disliked,484.89
+2026-11-24,4,Tuesday,Weekday,Lunch,Buttermilk,Beverage,Veg,704,726,L,68.4,67.69,0.71,1.0,Minimal / sold out,24.78
+2026-11-24,4,Tuesday,Weekday,Snack,Samosa,Snack,Veg,393,439,kg,15.07,14.9,0.17,1.1,Minimal / sold out,22.32
+2026-11-24,4,Tuesday,Weekday,Snack,Biscuits,Snack,Veg,393,439,kg,4.06,3.22,0.84,20.7,Low demand / disliked,109.18
+2026-11-24,4,Tuesday,Weekday,Snack,Tea,Beverage,Veg,393,439,L,53.68,50.48,3.2,6.0,Plate leftover,112.01
+2026-11-24,4,Tuesday,Weekday,Snack,Coffee,Beverage,Veg,393,439,L,31.33,30.56,0.77,2.5,Minimal / sold out,26.91
+2026-11-24,4,Tuesday,Weekday,Dinner,Chapati,Bread,Veg,673,681,kg,60.18,52.64,7.54,12.5,Plate leftover,527.53
+2026-11-24,4,Tuesday,Weekday,Dinner,Rice,Staple,Veg,673,681,kg,175.9,139.41,36.49,20.7,Plate leftover,1642.08
+2026-11-24,4,Tuesday,Weekday,Dinner,Mixed Dal,Gravy,Veg,673,681,kg,58.06,51.88,6.18,10.6,Plate leftover,340.05
+2026-11-24,4,Tuesday,Weekday,Dinner,Mixed Veg Curry,Curry,Veg,673,681,kg,52.46,37.21,15.25,29.1,Overproduction,1372.68
+2026-11-24,4,Tuesday,Weekday,Dinner,Aloo Fry,Dry Veg,Veg,673,681,kg,29.19,28.14,1.05,3.6,Plate leftover,89.24
+2026-11-24,4,Tuesday,Weekday,Dinner,Jeera Rice,Rice Dish,Veg,673,681,kg,66.12,59.58,6.54,9.9,Plate leftover,490.17
+2026-11-24,4,Tuesday,Weekday,Dinner,Egg Curry,Curry,Non-Veg,673,681,kg,42.7,32.6,10.1,23.7,Overproduction,1454.53
+2026-11-24,4,Tuesday,Weekday,Dinner,Curd,Dairy,Veg,673,681,kg,39.34,36.5,2.84,7.2,Spoilage / leftover,170.27
+2026-11-24,4,Tuesday,Weekday,Dinner,Banana,Fruit,Veg,673,681,kg,21.84,17.57,4.26,19.5,Plate leftover,255.76
+2026-11-25,4,Wednesday,Weekday,Breakfast,Kesari Bath,Sweet,Veg,501,437,kg,18.29,11.46,6.83,37.3,Low attendance,1092.73
+2026-11-25,4,Wednesday,Weekday,Breakfast,Idli,Tiffin,Veg,501,437,kg,46.68,37.28,9.4,20.1,Low attendance,564.25
+2026-11-25,4,Wednesday,Weekday,Breakfast,Aloo Paratha,Tiffin,Veg,501,437,kg,23.5,19.7,3.8,16.2,Low attendance,228.24
+2026-11-25,4,Wednesday,Weekday,Breakfast,Sambar,Gravy,Veg,501,437,kg,59.87,44.48,15.39,25.7,Low attendance,846.72
+2026-11-25,4,Wednesday,Weekday,Breakfast,Coconut Chutney,Side,Veg,501,437,kg,16.15,12.27,3.88,24.0,Low attendance,387.69
+2026-11-25,4,Wednesday,Weekday,Breakfast,Tea,Beverage,Veg,501,437,L,65.59,51.1,14.49,22.1,Low attendance,507.22
+2026-11-25,4,Wednesday,Weekday,Breakfast,Coffee,Beverage,Veg,501,437,L,41.61,30.52,11.09,26.6,Low attendance,388.03
+2026-11-25,4,Wednesday,Weekday,Breakfast,Bread Jam,Bread,Veg,501,437,kg,7.93,5.06,2.88,36.3,Low attendance,201.56
+2026-11-25,4,Wednesday,Weekday,Lunch,Rice,Staple,Veg,723,620,kg,188.06,119.3,68.75,36.6,Low attendance,3093.95
+2026-11-25,4,Wednesday,Weekday,Lunch,Chapati,Bread,Veg,723,620,kg,61.37,45.16,16.21,26.4,Low attendance,1134.58
+2026-11-25,4,Wednesday,Weekday,Lunch,Sambar,Gravy,Veg,723,620,kg,90.79,61.66,29.14,32.1,Low attendance,1602.47
+2026-11-25,4,Wednesday,Weekday,Lunch,Rasam,Gravy,Veg,723,620,kg,49.94,35.22,14.72,29.5,Low attendance,809.81
+2026-11-25,4,Wednesday,Weekday,Lunch,Mixed Veg Curry,Curry,Veg,723,620,kg,57.9,35.09,22.81,39.4,Low attendance,2052.88
+2026-11-25,4,Wednesday,Weekday,Lunch,Cabbage Poriyal,Dry Veg,Veg,723,620,kg,33.22,21.32,11.9,35.8,Low attendance,1011.22
+2026-11-25,4,Wednesday,Weekday,Lunch,Veg Biryani,Rice Dish,Veg,723,620,kg,119.75,103.46,16.29,13.6,Low attendance,1221.61
+2026-11-25,4,Wednesday,Weekday,Lunch,Egg Curry,Curry,Non-Veg,723,620,kg,45.33,31.44,13.89,30.6,Low attendance,1999.44
+2026-11-25,4,Wednesday,Weekday,Lunch,Curd,Dairy,Veg,723,620,kg,45.83,31.13,14.71,32.1,Low attendance,882.52
+2026-11-25,4,Wednesday,Weekday,Lunch,Papad,Side,Veg,723,620,kg,7.11,5.51,1.6,22.5,Low attendance,160.17
+2026-11-25,4,Wednesday,Weekday,Lunch,Salad,Side,Veg,723,620,kg,13.25,8.95,4.3,32.5,Low attendance,430.23
+2026-11-25,4,Wednesday,Weekday,Lunch,Buttermilk,Beverage,Veg,723,620,L,69.18,57.08,12.1,17.5,Low attendance,423.47
+2026-11-25,4,Wednesday,Weekday,Snack,Mirchi Bajji,Snack,Veg,395,384,kg,9.19,6.73,2.46,26.8,Plate leftover,319.66
+2026-11-25,4,Wednesday,Weekday,Snack,Bonda,Snack,Veg,395,384,kg,10.45,7.52,2.94,28.1,Overproduction,381.86
+2026-11-25,4,Wednesday,Weekday,Snack,Tea,Beverage,Veg,395,384,L,51.77,40.28,11.48,22.2,Plate leftover,401.96
+2026-11-25,4,Wednesday,Weekday,Snack,Coffee,Beverage,Veg,395,384,L,31.61,29.02,2.59,8.2,Plate leftover,90.8
+2026-11-25,4,Wednesday,Weekday,Dinner,Chapati,Bread,Veg,649,648,kg,56.7,50.76,5.95,10.5,Plate leftover,416.19
+2026-11-25,4,Wednesday,Weekday,Dinner,Rice,Staple,Veg,649,648,kg,172.81,130.59,42.22,24.4,Overproduction,1899.92
+2026-11-25,4,Wednesday,Weekday,Dinner,Dal Tadka,Gravy,Veg,649,648,kg,68.26,54.65,13.61,19.9,Plate leftover,748.47
+2026-11-25,4,Wednesday,Weekday,Dinner,Palak Paneer,Curry,Veg,649,648,kg,28.27,23.24,5.03,17.8,Plate leftover,452.3
+2026-11-25,4,Wednesday,Weekday,Dinner,Cabbage Poriyal,Dry Veg,Veg,649,648,kg,27.88,19.99,7.89,28.3,Low demand / disliked,670.36
+2026-11-25,4,Wednesday,Weekday,Dinner,Tomato Rice,Rice Dish,Veg,649,648,kg,68.67,55.03,13.64,19.9,Plate leftover,1023.12
+2026-11-25,4,Wednesday,Weekday,Dinner,Curd,Dairy,Veg,649,648,kg,41.29,33.15,8.13,19.7,Plate leftover,487.84
+2026-11-26,4,Thursday,Weekday,Breakfast,Khara Bath,Tiffin,Veg,502,508,kg,33.81,22.85,10.96,32.4,Low demand / disliked,657.42
+2026-11-26,4,Thursday,Weekday,Breakfast,Bisibele Bath,Rice Dish,Veg,502,508,kg,51.94,41.64,10.31,19.8,Overproduction,772.91
+2026-11-26,4,Thursday,Weekday,Breakfast,Rava Idli,Tiffin,Veg,502,508,kg,29.59,24.34,5.26,17.8,Plate leftover,315.54
+2026-11-26,4,Thursday,Weekday,Breakfast,Omelette,Protein,Non-Veg,502,508,kg,15.82,13.63,2.19,13.8,Plate leftover,525.67
+2026-11-26,4,Thursday,Weekday,Breakfast,Sambar,Gravy,Veg,502,508,kg,66.32,47.7,18.62,28.1,Overproduction,1024.1
+2026-11-26,4,Thursday,Weekday,Breakfast,Coconut Chutney,Side,Veg,502,508,kg,15.93,13.37,2.56,16.1,Plate leftover,256.08
+2026-11-26,4,Thursday,Weekday,Breakfast,Tea,Beverage,Veg,502,508,L,64.75,56.06,8.68,13.4,Plate leftover,303.97
+2026-11-26,4,Thursday,Weekday,Breakfast,Coffee,Beverage,Veg,502,508,L,40.45,38.97,1.48,3.7,Plate leftover,51.84
+2026-11-26,4,Thursday,Weekday,Breakfast,Bread Jam,Bread,Veg,502,508,kg,8.94,6.59,2.35,26.3,Overproduction,164.38
+2026-11-26,4,Thursday,Weekday,Lunch,Rice,Staple,Veg,717,671,kg,192.09,140.88,51.21,26.7,Overproduction,2304.31
+2026-11-26,4,Thursday,Weekday,Lunch,Chapati,Bread,Veg,717,671,kg,60.25,52.89,7.36,12.2,Plate leftover,515.49
+2026-11-26,4,Thursday,Weekday,Lunch,Dal Tadka,Gravy,Veg,717,671,kg,83.62,65.75,17.87,21.4,Overproduction,982.62
+2026-11-26,4,Thursday,Weekday,Lunch,Rajma Masala,Curry,Veg,717,671,kg,41.38,32.99,8.39,20.3,Plate leftover,754.86
+2026-11-26,4,Thursday,Weekday,Lunch,Carrot Beans Palya,Dry Veg,Veg,717,671,kg,34.79,23.71,11.07,31.8,Low demand / disliked,941.33
+2026-11-26,4,Thursday,Weekday,Lunch,Payasam,Sweet,Veg,717,671,kg,37.95,31.95,6.01,15.8,Plate leftover,960.91
+2026-11-26,4,Thursday,Weekday,Lunch,Curd,Dairy,Veg,717,671,kg,41.56,30.79,10.76,25.9,Spoilage / leftover,645.73
+2026-11-26,4,Thursday,Weekday,Lunch,Papad,Side,Veg,717,671,kg,6.85,5.66,1.19,17.3,Plate leftover,118.55
+2026-11-26,4,Thursday,Weekday,Lunch,Salad,Side,Veg,717,671,kg,13.89,9.25,4.63,33.4,Plate leftover,463.48
+2026-11-26,4,Thursday,Weekday,Lunch,Buttermilk,Beverage,Veg,717,671,L,75.82,60.49,15.33,20.2,Overproduction,536.53
+2026-11-26,4,Thursday,Weekday,Snack,Pani Puri,Snack,Veg,395,368,kg,13.03,12.75,0.29,2.2,Minimal / sold out,37.38
+2026-11-26,4,Thursday,Weekday,Snack,Veg Cutlet,Snack,Veg,395,368,kg,9.24,5.69,3.54,38.4,Plate leftover,460.83
+2026-11-26,4,Thursday,Weekday,Snack,Tea,Beverage,Veg,395,368,L,50.18,41.06,9.12,18.2,Plate leftover,319.23
+2026-11-26,4,Thursday,Weekday,Snack,Coffee,Beverage,Veg,395,368,L,31.18,27.21,3.97,12.7,Plate leftover,138.97
+2026-11-26,4,Thursday,Weekday,Dinner,Chapati,Bread,Veg,664,642,kg,61.85,49.54,12.31,19.9,Overproduction,861.97
+2026-11-26,4,Thursday,Weekday,Dinner,Rice,Staple,Veg,664,642,kg,179.81,144.4,35.41,19.7,Overproduction,1593.43
+2026-11-26,4,Thursday,Weekday,Dinner,Dal Fry,Gravy,Veg,664,642,kg,77.65,59.46,18.19,23.4,Overproduction,1000.53
+2026-11-26,4,Thursday,Weekday,Dinner,Kadai Veg,Curry,Veg,664,642,kg,35.84,31.03,4.81,13.4,Plate leftover,433.03
+2026-11-26,4,Thursday,Weekday,Dinner,Beetroot Palya,Dry Veg,Veg,664,642,kg,30.96,20.36,10.61,34.3,Plate leftover,901.52
+2026-11-26,4,Thursday,Weekday,Dinner,Parotta,Bread,Veg,664,642,kg,42.52,39.08,3.44,8.1,Plate leftover,240.69
+2026-11-26,4,Thursday,Weekday,Dinner,Curd,Dairy,Veg,664,642,kg,41.73,31.39,10.34,24.8,Plate leftover,620.56
+2026-11-26,4,Thursday,Weekday,Dinner,Milk,Dairy,Veg,664,642,L,42.52,35.18,7.34,17.3,Plate leftover,440.52
+2026-11-27,4,Friday,Weekday,Breakfast,Chapati Kurma,Tiffin,Veg,501,456,kg,34.1,23.52,10.57,31.0,Plate leftover,634.27
+2026-11-27,4,Friday,Weekday,Breakfast,Poha,Tiffin,Veg,501,456,kg,29.6,19.69,9.91,33.5,Low demand / disliked,594.58
+2026-11-27,4,Friday,Weekday,Breakfast,Upma,Tiffin,Veg,501,456,kg,44.97,30.78,14.19,31.6,Low demand / disliked,851.67
+2026-11-27,4,Friday,Weekday,Breakfast,Sambar,Gravy,Veg,501,456,kg,66.01,47.1,18.91,28.6,Overproduction,1040.02
+2026-11-27,4,Friday,Weekday,Breakfast,Coconut Chutney,Side,Veg,501,456,kg,15.29,11.62,3.67,24.0,Plate leftover,367.4
+2026-11-27,4,Friday,Weekday,Breakfast,Tea,Beverage,Veg,501,456,L,67.45,56.88,10.57,15.7,Plate leftover,370.09
+2026-11-27,4,Friday,Weekday,Breakfast,Coffee,Beverage,Veg,501,456,L,39.42,30.69,8.73,22.1,Plate leftover,305.46
+2026-11-27,4,Friday,Weekday,Breakfast,Bread Jam,Bread,Veg,501,456,kg,8.69,5.56,3.13,36.0,Low demand / disliked,218.9
+2026-11-27,4,Friday,Weekday,Lunch,Rice,Staple,Veg,689,749,kg,175.96,164.03,11.93,6.8,Plate leftover,536.9
+2026-11-27,4,Friday,Weekday,Lunch,Chapati,Bread,Veg,689,749,kg,56.7,49.18,7.52,13.3,Plate leftover,526.4
+2026-11-27,4,Friday,Weekday,Lunch,Mixed Dal,Gravy,Veg,689,749,kg,61.86,54.55,7.31,11.8,Plate leftover,402.18
+2026-11-27,4,Friday,Weekday,Lunch,Rasam,Gravy,Veg,689,749,kg,55.31,39.2,16.11,29.1,Overproduction,886.25
+2026-11-27,4,Friday,Weekday,Lunch,Veg Kurma,Curry,Veg,689,749,kg,44.1,43.02,1.07,2.4,Minimal / sold out,96.65
+2026-11-27,4,Friday,Weekday,Lunch,Bhindi Fry,Dry Veg,Veg,689,749,kg,30.28,26.31,3.97,13.1,Plate leftover,337.22
+2026-11-27,4,Friday,Weekday,Lunch,Curd Rice,Rice Dish,Veg,689,749,kg,73.58,60.46,13.12,17.8,Low demand / disliked,984.1
+2026-11-27,4,Friday,Weekday,Lunch,Fish Fry,Protein,Non-Veg,689,749,kg,30.08,25.56,4.52,15.0,Plate leftover,1084.06
+2026-11-27,4,Friday,Weekday,Lunch,Curd,Dairy,Veg,689,749,kg,39.74,37.85,1.89,4.8,Spoilage / leftover,113.37
+2026-11-27,4,Friday,Weekday,Lunch,Papad,Side,Veg,689,749,kg,7.2,6.13,1.07,14.9,Plate leftover,106.96
+2026-11-27,4,Friday,Weekday,Lunch,Salad,Side,Veg,689,749,kg,14.59,9.03,5.57,38.1,Low demand / disliked,556.5
+2026-11-27,4,Friday,Weekday,Lunch,Buttermilk,Beverage,Veg,689,749,L,69.55,67.87,1.68,2.4,Spoilage / leftover,58.89
+2026-11-27,4,Friday,Weekday,Snack,Vada Pav,Snack,Veg,409,383,kg,15.82,12.0,3.82,24.1,Overproduction,496.52
+2026-11-27,4,Friday,Weekday,Snack,Sandwich,Snack,Veg,409,383,kg,13.47,11.41,2.06,15.3,Plate leftover,268.21
+2026-11-27,4,Friday,Weekday,Snack,Tea,Beverage,Veg,409,383,L,53.72,38.43,15.29,28.5,Plate leftover,535.07
+2026-11-27,4,Friday,Weekday,Snack,Coffee,Beverage,Veg,409,383,L,36.29,27.22,9.07,25.0,Overproduction,317.57
+2026-11-27,4,Friday,Weekday,Dinner,Chapati,Bread,Veg,636,623,kg,54.59,47.26,7.34,13.4,Plate leftover,513.5
+2026-11-27,4,Friday,Weekday,Dinner,Rice,Staple,Veg,636,623,kg,156.08,133.79,22.29,14.3,Plate leftover,1003.24
+2026-11-27,4,Friday,Weekday,Dinner,Sambar,Gravy,Veg,636,623,kg,81.28,72.49,8.79,10.8,Plate leftover,483.57
+2026-11-27,4,Friday,Weekday,Dinner,Soya Chunks Curry,Curry,Veg,636,623,kg,25.8,17.37,8.43,32.7,Low demand / disliked,758.55
+2026-11-27,4,Friday,Weekday,Dinner,Beans Poriyal,Dry Veg,Veg,636,623,kg,28.01,23.06,4.96,17.7,Low demand / disliked,421.27
+2026-11-27,4,Friday,Weekday,Dinner,Khichdi,Rice Dish,Veg,636,623,kg,55.45,34.89,20.56,37.1,Low demand / disliked,1541.8
+2026-11-27,4,Friday,Weekday,Dinner,Curd,Dairy,Veg,636,623,kg,38.01,29.73,8.28,21.8,Spoilage / leftover,496.92
+2026-11-27,4,Friday,Weekday,Dinner,Banana,Fruit,Veg,636,623,kg,22.42,18.62,3.8,16.9,Overproduction,227.94
+2026-11-28,4,Saturday,Weekend,Breakfast,Uttapam,Tiffin,Veg,464,425,kg,22.06,15.18,6.88,31.2,Plate leftover,412.72
+2026-11-28,4,Saturday,Weekend,Breakfast,Dosa,Tiffin,Veg,464,425,kg,27.91,23.11,4.8,17.2,Plate leftover,288.27
+2026-11-28,4,Saturday,Weekend,Breakfast,Omelette,Protein,Non-Veg,464,425,kg,13.94,10.93,3.01,21.6,Plate leftover,721.93
+2026-11-28,4,Saturday,Weekend,Breakfast,Sambar,Gravy,Veg,464,425,kg,62.98,45.1,17.88,28.4,Overproduction,983.31
+2026-11-28,4,Saturday,Weekend,Breakfast,Coconut Chutney,Side,Veg,464,425,kg,14.06,10.08,3.99,28.3,Spoilage / leftover,398.61
+2026-11-28,4,Saturday,Weekend,Breakfast,Tea,Beverage,Veg,464,425,L,59.33,47.34,11.99,20.2,Plate leftover,419.51
+2026-11-28,4,Saturday,Weekend,Breakfast,Coffee,Beverage,Veg,464,425,L,39.64,32.14,7.5,18.9,Plate leftover,262.42
+2026-11-28,4,Saturday,Weekend,Breakfast,Bread Jam,Bread,Veg,464,425,kg,8.37,5.08,3.29,39.3,Low demand / disliked,230.22
+2026-11-28,4,Saturday,Weekend,Lunch,Rice,Staple,Veg,650,562,kg,171.01,125.3,45.72,26.7,Low attendance,2057.19
+2026-11-28,4,Saturday,Weekend,Lunch,Chapati,Bread,Veg,650,562,kg,61.38,40.29,21.1,34.4,Low attendance,1476.65
+2026-11-28,4,Saturday,Weekend,Lunch,Moong Dal,Gravy,Veg,650,562,kg,60.71,42.43,18.28,30.1,Low attendance,1005.15
+2026-11-28,4,Saturday,Weekend,Lunch,Rasam,Gravy,Veg,650,562,kg,46.02,35.39,10.63,23.1,Low attendance,584.44
+2026-11-28,4,Saturday,Weekend,Lunch,Palak Paneer,Curry,Veg,650,562,kg,28.74,21.59,7.15,24.9,Low attendance,643.59
+2026-11-28,4,Saturday,Weekend,Lunch,Aloo Fry,Dry Veg,Veg,650,562,kg,30.83,26.88,3.95,12.8,Low attendance,335.44
+2026-11-28,4,Saturday,Weekend,Lunch,Curd,Dairy,Veg,650,562,kg,40.99,27.89,13.1,32.0,Low attendance,785.95
+2026-11-28,4,Saturday,Weekend,Lunch,Papad,Side,Veg,650,562,kg,6.6,4.65,1.96,29.6,Low attendance,195.8
+2026-11-28,4,Saturday,Weekend,Lunch,Salad,Side,Veg,650,562,kg,12.37,6.55,5.82,47.0,Low attendance,582.17
+2026-11-28,4,Saturday,Weekend,Lunch,Buttermilk,Beverage,Veg,650,562,L,68.62,50.65,17.97,26.2,Low attendance,628.93
+2026-11-28,4,Saturday,Weekend,Snack,Sprouts Chaat,Snack,Veg,362,310,kg,7.74,5.39,2.35,30.4,Low attendance,306.03
+2026-11-28,4,Saturday,Weekend,Snack,French Fries,Snack,Veg,362,310,kg,15.54,11.1,4.44,28.6,Low attendance,577.74
+2026-11-28,4,Saturday,Weekend,Snack,Samosa,Snack,Veg,362,310,kg,14.58,11.32,3.26,22.4,Low attendance,423.73
+2026-11-28,4,Saturday,Weekend,Snack,Egg Puff,Snack,Non-Veg,362,310,kg,7.74,5.38,2.36,30.4,Low attendance,490.07
+2026-11-28,4,Saturday,Weekend,Snack,Tea,Beverage,Veg,362,310,L,48.84,33.64,15.2,31.1,Low attendance,532.13
+2026-11-28,4,Saturday,Weekend,Snack,Coffee,Beverage,Veg,362,310,L,29.53,21.98,7.55,25.6,Low attendance,264.15
+2026-11-28,4,Saturday,Weekend,Dinner,Chapati,Bread,Veg,609,529,kg,51.75,40.24,11.52,22.3,Low attendance,806.11
+2026-11-28,4,Saturday,Weekend,Dinner,Rice,Staple,Veg,609,529,kg,157.59,125.96,31.63,20.1,Low attendance,1423.27
+2026-11-28,4,Saturday,Weekend,Dinner,Dal Tadka,Gravy,Veg,609,529,kg,67.05,48.27,18.79,28.0,Low attendance,1033.2
+2026-11-28,4,Saturday,Weekend,Dinner,Veg Kurma,Curry,Veg,609,529,kg,43.35,27.7,15.65,36.1,Low attendance,1408.19
+2026-11-28,4,Saturday,Weekend,Dinner,Carrot Beans Palya,Dry Veg,Veg,609,529,kg,25.84,19.27,6.57,25.4,Low attendance,558.37
+2026-11-28,4,Saturday,Weekend,Dinner,Veg Pulao,Rice Dish,Veg,609,529,kg,63.77,51.97,11.8,18.5,Low attendance,885.32
+2026-11-28,4,Saturday,Weekend,Dinner,Egg Bhurji,Protein,Non-Veg,609,529,kg,28.5,20.41,8.09,28.4,Low attendance,1942.41
+2026-11-28,4,Saturday,Weekend,Dinner,Curd,Dairy,Veg,609,529,kg,39.89,26.36,13.53,33.9,Low attendance,812.08
+2026-11-29,4,Sunday,Weekend,Breakfast,Poori,Tiffin,Veg,427,273,kg,22.37,13.02,9.35,41.8,Low attendance,560.83
+2026-11-29,4,Sunday,Weekend,Breakfast,Kesari Bath,Sweet,Veg,427,273,kg,14.54,7.78,6.77,46.5,Low attendance,1082.87
+2026-11-29,4,Sunday,Weekend,Breakfast,Potato Bhaji,Side,Veg,427,273,kg,19.68,10.47,9.22,46.8,Low attendance,921.59
+2026-11-29,4,Sunday,Weekend,Breakfast,Tea,Beverage,Veg,427,273,L,57.18,27.15,30.02,52.5,Low attendance,1050.78
+2026-11-29,4,Sunday,Weekend,Breakfast,Coffee,Beverage,Veg,427,273,L,34.15,19.81,14.34,42.0,Low attendance,501.96
+2026-11-29,4,Sunday,Weekend,Breakfast,Bread Jam,Bread,Veg,427,273,kg,6.86,3.11,3.75,54.6,Low attendance,262.55
+2026-11-29,4,Sunday,Weekend,Lunch,Rice,Staple,Veg,604,485,kg,157.73,110.21,47.52,30.1,Low attendance,2138.53
+2026-11-29,4,Sunday,Weekend,Lunch,Chapati,Bread,Veg,604,485,kg,52.6,33.62,18.97,36.1,Low attendance,1328.16
+2026-11-29,4,Sunday,Weekend,Lunch,Dal Fry,Gravy,Veg,604,485,kg,63.2,41.83,21.36,33.8,Low attendance,1175.06
+2026-11-29,4,Sunday,Weekend,Lunch,Chana Masala,Curry,Veg,604,485,kg,41.77,28.67,13.1,31.4,Low attendance,1178.75
+2026-11-29,4,Sunday,Weekend,Lunch,Cabbage Poriyal,Dry Veg,Veg,604,485,kg,28.77,14.41,14.36,49.9,Low attendance,1220.31
+2026-11-29,4,Sunday,Weekend,Lunch,Chicken Biryani,Rice Dish,Non-Veg,604,485,kg,103.6,87.77,15.83,15.3,Low attendance,1899.6
+2026-11-29,4,Sunday,Weekend,Lunch,Gulab Jamun,Sweet,Veg,604,485,kg,34.81,26.3,8.51,24.5,Low attendance,1361.86
+2026-11-29,4,Sunday,Weekend,Lunch,Curd,Dairy,Veg,604,485,kg,37.63,25.15,12.48,33.2,Low attendance,748.71
+2026-11-29,4,Sunday,Weekend,Lunch,Papad,Side,Veg,604,485,kg,6.18,4.34,1.83,29.7,Low attendance,183.44
+2026-11-29,4,Sunday,Weekend,Lunch,Salad,Side,Veg,604,485,kg,12.26,5.76,6.5,53.0,Low attendance,650.21
+2026-11-29,4,Sunday,Weekend,Lunch,Buttermilk,Beverage,Veg,604,485,L,65.91,43.82,22.09,33.5,Low attendance,773.28
+2026-11-29,4,Sunday,Weekend,Snack,Biscuits,Snack,Veg,345,289,kg,3.4,2.23,1.17,34.4,Low attendance,152.34
+2026-11-29,4,Sunday,Weekend,Snack,Pakoda,Snack,Veg,345,289,kg,9.08,6.01,3.07,33.8,Low attendance,398.51
+2026-11-29,4,Sunday,Weekend,Snack,Veg Maggi,Snack,Veg,345,289,kg,23.19,18.95,4.24,18.3,Low attendance,550.55
+2026-11-29,4,Sunday,Weekend,Snack,Tea,Beverage,Veg,345,289,L,44.34,30.98,13.36,30.1,Low attendance,467.5
+2026-11-29,4,Sunday,Weekend,Snack,Coffee,Beverage,Veg,345,289,L,28.31,21.63,6.69,23.6,Low attendance,234.06
+2026-11-29,4,Sunday,Weekend,Dinner,Chapati,Bread,Veg,569,420,kg,46.89,29.0,17.89,38.2,Low attendance,1252.64
+2026-11-29,4,Sunday,Weekend,Dinner,Rice,Staple,Veg,569,420,kg,142.27,83.83,58.44,41.1,Low attendance,2629.87
+2026-11-29,4,Sunday,Weekend,Dinner,Mixed Dal,Gravy,Veg,569,420,kg,56.94,30.19,26.75,47.0,Low attendance,1471.03
+2026-11-29,4,Sunday,Weekend,Dinner,Mushroom Masala,Curry,Veg,569,420,kg,22.98,13.72,9.25,40.3,Low attendance,832.75
+2026-11-29,4,Sunday,Weekend,Dinner,Bhindi Fry,Dry Veg,Veg,569,420,kg,27.37,14.8,12.57,45.9,Low attendance,1068.44
+2026-11-29,4,Sunday,Weekend,Dinner,Lemon Rice,Rice Dish,Veg,569,420,kg,67.29,36.12,31.17,46.3,Low attendance,2337.93
+2026-11-29,4,Sunday,Weekend,Dinner,Curd,Dairy,Veg,569,420,kg,33.01,19.68,13.33,40.4,Low attendance,799.77
+2026-11-29,4,Sunday,Weekend,Dinner,Milk,Dairy,Veg,569,420,L,36.54,21.39,15.15,41.5,Low attendance,908.95
